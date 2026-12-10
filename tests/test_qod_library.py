@@ -203,7 +203,8 @@ class AttackerTests(unittest.TestCase):
             nd = int(rng.integers(3, 8))
             Ar, Br = rng.standard_normal((nd, nd)), rng.standard_normal((int(rng.integers(1, nd)), nd))
             sol = qod.optimal_attack(Ar @ Ar.T, Br.T @ Br, rng.uniform(0.1, 3), rng.uniform(0.1, 3))
-            self.assertLessEqual(sol.upper_bound - sol.value, 1e-7 * sol.value)
+            # relative duality gap; 1e-6 leaves room for differences between BLAS builds
+            self.assertLessEqual(sol.upper_bound - sol.value, 1e-6 * sol.value)
 
     def test_theorem1_ratio_and_perfect_stealth(self):
         V = np.diag([1.0, 2.0, 0.0])
