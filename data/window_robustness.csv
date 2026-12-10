@@ -1,0 +1,11 @@
+quantity,value
+open_loop_ceiling_ratio,2.555379e-03
+signal_variance,3.983549e-10
+measurement_variance,1.000000e-12
+max_relative_increase,4.098906e+01
+ratio[precurved],1.841390e-04
+ratio[ell_scale=0.1],4.156838e-03
+ratio[ell_scale=1],1.841390e-04
+ratio[ell_scale=10],6.991944e-06
+ratio[curvature_row],7.731824e-03
+ratio[slope_shifted_8],2.642832e-06

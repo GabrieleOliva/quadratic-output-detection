@@ -1,0 +1,12 @@
+quantity,window_short,window_matched
+density_N_per_m,3,3
+duration_s,300,300
+threshold,43.9696,43.9696
+max_statistic_during_event,51.3018,174.758
+median_statistic_during_event,15.7454,107.306
+detection_delay_s,20.92,7.44
+peak_displacement_m,0.260304,0.260304
+peak_gauge_slope,0.00195075,0.00195075
+max_statistic_before_event,28.7672,18.2178
+window_samples,50,750
+window_seconds,1.00,15.00

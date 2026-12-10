@@ -1,0 +1,45 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "quadratic-output-detection"
+version = "1.0.0"
+description = "Innovation-based detection, localization and attack analysis for linear systems with quadratic outputs"
+readme = "docs/library.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [
+    { name = "Gabriele Oliva" },
+    { name = "Camilla Fioravanti" },
+    { name = "Marta Menci" },
+    { name = "Bianca Mazzá" },
+    { name = "Marcello Vasta" },
+    { name = "Roberto Setola" },
+]
+keywords = ["fault detection", "extended Kalman filter", "quadratic measurement",
+            "innovation test", "stealthy attacks", "sensor placement"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Intended Audience :: Science/Research",
+    "Topic :: Scientific/Engineering",
+    "Operating System :: OS Independent",
+]
+dependencies = ["numpy>=2.0", "scipy>=1.13"]
+
+[project.optional-dependencies]
+sdp = ["cvxpy>=1.4", "scs>=3.2"]
+test = ["pytest>=7"]
+
+[project.urls]
+Repository = "https://github.com/GabrieleOliva/quadratic-output-detection"
+
+[tool.setuptools.packages.find]
+include = ["qod", "qod.*"]
+
+[tool.setuptools.package-data]
+qod = ["py.typed"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

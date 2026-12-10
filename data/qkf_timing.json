@@ -1,0 +1,10 @@
+{
+  "ekf2_runs1_ms_per_run_step": 0.04656062499634572,
+  "ekf2_runs50_ms_per_run_step": 0.00554448125003546,
+  "ekf1_runs1_ms_per_run_step": 0.045858960002078675,
+  "ekf1_runs50_ms_per_run_step": 0.005481720850002603,
+  "lkf_runs1_ms_per_run_step": 0.02381479000177933,
+  "lkf_runs50_ms_per_run_step": 0.0008011687499674735,
+  "qkf_runs1_ms_per_run_step": 0.5320254175057926,
+  "qkf_runs50_ms_per_run_step": 0.7020316937501775
+}

@@ -1,0 +1,11 @@
+# Source distribution of the library: package, docs, examples, library tests.
+# The paper scripts (src/) and data (data/) are not part of it, so the tests
+# that compare the library with them are left out as well.
+include LICENSE CITATION.cff CHANGELOG.md
+include docs/library.md
+recursive-include examples *.py
+include tests/test_qod_library.py
+exclude tests/test_qod_equivalence.py tests/test_cable_model.py
+prune src
+prune data
+global-exclude __pycache__ *.py[cod]

@@ -1,0 +1,15 @@
+check,value
+axial_stiffness_EA,10000000.0
+effective_tension_min,40000.0
+effective_tension_max,135181.4396192743
+plant_spectral_radius,0.9996675961274812
+forward_euler_stability_limit,0.06861688226547819
+time_step_fraction_of_stability_limit,0.29147345871268465
+filter_error_spectral_radius,0.9965556926759609
+prediction_covariance_symmetry_error,0.0
+prediction_covariance_min_eigenvalue,3.687826332350841e-08
+innovation_covariance_min_eigenvalue,1.172250907628938e-12
+n40_midpoint_rel_error_vs_continuum,0.018986326631842562
+n40_l2_rel_error_vs_continuum,0.0043595869150048075
+continuum_midpoint_displacement,9.754584944952125
+continuum_l2_displacement,153.81742584127917

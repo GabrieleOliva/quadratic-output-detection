@@ -1,0 +1,452 @@
+WHITE-INNOVATION REFERENCE (M=50, 250 looks, 200000 intervals, seed 20261115): 95% quantile 29.602 (m=10), 27.888 (m=9); crossing rate at 33.80: 0.0122; median 21.13
+COMMON RANDOM NUMBERS: 116 seed keys, 75 shared by several monitors; fingerprint mismatches: 0 []; seed collisions: []
+NULL RUNS (interval false-alarm probability at the Bonferroni threshold, M=50)
+   A_ekf1_null                  FA 0.008 [0.003,0.016] median max T 21.2 matched thr 29.7 FA@29.62 0.052 nees=80.06 nees_se=0.1393 max_abs_mean_innov=7.053e-09 ks_p=0.9857
+   A_ekf2_null                  FA 0.007 [0.003,0.014] median max T 21.2 matched thr 29.6 FA@29.62 0.049 nees=80.06 nees_se=0.1393 max_abs_mean_innov=6.958e-09 ks_p=0.9321
+   A_lkf_null                   FA 0.009 [0.004,0.017] median max T 21.3 matched thr 29.7 FA@29.62 0.053 nees=80.13 nees_se=0.1394 max_abs_mean_innov=6.062e-09 ks_p=0.996
+   A_lkf_star_null              FA 0.009 [0.004,0.017] median max T 21.3 matched thr 29.7 FA@29.62 0.053 nees=80.13 nees_se=0.1394 max_abs_mean_innov=6.062e-09 ks_p=0.996
+   A_ukf_null                   FA 0.007 [0.003,0.014] median max T 21.2 matched thr 29.6 FA@29.62 0.049 nees=80.05 nees_se=0.1393 max_abs_mean_innov=6.958e-09 ks_p=0.9499
+   C_ekf1_s-0.025_null          FA 0.010 [0.005,0.018] median max T 21.1 matched thr 29.6 FA@29.62 0.051 nees=80.23 nees_se=0.1406 max_abs_mean_innov=9.115e-09 ks_p=0.9361
+   C_ekf1_s-0.05_null           FA 0.014 [0.008,0.023] median max T 21.1 matched thr 29.8 FA@29.62 0.054 nees=80.07 nees_se=0.1362 max_abs_mean_innov=3.674e-09 ks_p=0.797
+   C_ekf1_s0.01_null            FA 0.011 [0.006,0.020] median max T 21.5 matched thr 29.5 FA@29.62 0.045 nees=80.06 nees_se=0.1381 max_abs_mean_innov=4.454e-09 ks_p=0.06976
+   C_ekf1_s0.02_null            FA 0.014 [0.008,0.023] median max T 21.2 matched thr 29.3 FA@29.62 0.045 nees=79.76 nees_se=0.1388 max_abs_mean_innov=4.329e-09 ks_p=0.5345
+   C_ekf1_s0.05_null            FA 0.008 [0.003,0.016] median max T 21.1 matched thr 29.4 FA@29.62 0.046 nees=80.1 nees_se=0.1339 max_abs_mean_innov=4.787e-09 ks_p=0.8242
+   C_ekf1_s0.1_null             FA 0.015 [0.008,0.025] median max T 21.3 matched thr 30.0 FA@29.62 0.059 nees=80.19 nees_se=0.1368 max_abs_mean_innov=5.099e-09 ks_p=0.8488
+   C_ekf2_s-0.025_null          FA 0.012 [0.006,0.021] median max T 21.1 matched thr 29.6 FA@29.62 0.049 nees=80.2 nees_se=0.1403 max_abs_mean_innov=5.597e-09 ks_p=0.6695
+   C_ekf2_s-0.05_null           FA 0.012 [0.006,0.021] median max T 21.1 matched thr 29.7 FA@29.62 0.052 nees=80.07 nees_se=0.1363 max_abs_mean_innov=3.319e-09 ks_p=0.8448
+   C_ekf2_s0.01_null            FA 0.011 [0.006,0.020] median max T 21.5 matched thr 29.5 FA@29.62 0.045 nees=80.06 nees_se=0.1381 max_abs_mean_innov=2.986e-09 ks_p=0.06388
+   C_ekf2_s0.02_null            FA 0.014 [0.008,0.023] median max T 21.2 matched thr 29.3 FA@29.62 0.045 nees=79.76 nees_se=0.1388 max_abs_mean_innov=4.433e-09 ks_p=0.5555
+   C_ekf2_s0.05_null            FA 0.008 [0.003,0.016] median max T 21.1 matched thr 29.3 FA@29.62 0.046 nees=80.1 nees_se=0.1339 max_abs_mean_innov=4.869e-09 ks_p=0.845
+   C_ekf2_s0.1_null             FA 0.014 [0.008,0.023] median max T 21.3 matched thr 30.0 FA@29.62 0.059 nees=80.19 nees_se=0.1368 max_abs_mean_innov=5.156e-09 ks_p=0.8147
+   C_lkf_s-0.025_null           FA 0.000 [0.000,0.004] median max T 7.9 matched thr 11.8 FA@29.62 0.000 nees=462.1 nees_se=2.122 max_abs_mean_innov=3.583e-09 ks_p=0
+   C_lkf_s-0.05_null            FA 0.000 [0.000,0.004] median max T 7.7 matched thr 12.2 FA@29.62 0.000 nees=1594 nees_se=8.018 max_abs_mean_innov=6.27e-09 ks_p=0
+   C_lkf_s0.01_null             FA 0.339 [0.310,0.369] median max T 31.0 matched thr 43.1 FA@29.62 0.582 nees=136.3 nees_se=0.3521 max_abs_mean_innov=3.219e-09 ks_p=0
+   C_lkf_s0.02_null             FA 0.868 [0.845,0.888] median max T 42.7 matched thr 61.1 FA@29.62 0.953 nees=311.8 nees_se=1.294 max_abs_mean_innov=6.392e-09 ks_p=0
+   C_lkf_s0.05_null             FA 1.000 [0.996,1.000] median max T 92.1 matched thr 138.0 FA@29.62 1.000 nees=1564 nees_se=8.328 max_abs_mean_innov=1.294e-08 ks_p=0
+   C_lkf_s0.1_null              FA 1.000 [0.996,1.000] median max T 219.4 matched thr 336.7 FA@29.62 1.000 nees=6012 nees_se=31.89 max_abs_mean_innov=1.15e-08 ks_p=0
+   C_lkf_star_s-0.025_null      FA 0.019 [0.011,0.030] median max T 21.3 matched thr 30.7 FA@29.62 0.071 nees=80.32 nees_se=0.1406 max_abs_mean_innov=2.492e-08 ks_p=0.01888
+   C_lkf_star_s-0.05_null       FA 0.012 [0.006,0.021] median max T 21.2 matched thr 30.0 FA@29.62 0.055 nees=80.19 nees_se=0.1363 max_abs_mean_innov=8.407e-09 ks_p=0.5589
+   C_lkf_star_s0.01_null        FA 0.011 [0.006,0.020] median max T 21.4 matched thr 29.5 FA@29.62 0.048 nees=80.14 nees_se=0.1383 max_abs_mean_innov=2.656e-09 ks_p=0.0756
+   C_lkf_star_s0.02_null        FA 0.015 [0.008,0.025] median max T 21.3 matched thr 29.4 FA@29.62 0.045 nees=79.83 nees_se=0.1389 max_abs_mean_innov=5.055e-09 ks_p=0.7082
+   C_lkf_star_s0.05_null        FA 0.008 [0.003,0.016] median max T 21.2 matched thr 29.4 FA@29.62 0.047 nees=80.15 nees_se=0.134 max_abs_mean_innov=4.89e-09 ks_p=0.847
+   C_lkf_star_s0.1_null         FA 0.015 [0.008,0.025] median max T 21.3 matched thr 30.0 FA@29.62 0.058 nees=80.23 nees_se=0.1369 max_abs_mean_innov=5.466e-09 ks_p=0.8224
+   C_ukf_s-0.025_null           FA 0.012 [0.006,0.021] median max T 21.0 matched thr 29.5 FA@29.62 0.047 nees=80.18 nees_se=0.1403 max_abs_mean_innov=5.563e-09 ks_p=0.874
+   C_ukf_s-0.05_null            FA 0.012 [0.006,0.021] median max T 21.1 matched thr 29.7 FA@29.62 0.052 nees=80.06 nees_se=0.1362 max_abs_mean_innov=3.32e-09 ks_p=0.8527
+   C_ukf_s0.01_null             FA 0.011 [0.006,0.020] median max T 21.5 matched thr 29.5 FA@29.62 0.045 nees=80.06 nees_se=0.1381 max_abs_mean_innov=2.986e-09 ks_p=0.06414
+   C_ukf_s0.02_null             FA 0.014 [0.008,0.023] median max T 21.2 matched thr 29.3 FA@29.62 0.045 nees=79.76 nees_se=0.1388 max_abs_mean_innov=4.433e-09 ks_p=0.5555
+   C_ukf_s0.05_null             FA 0.008 [0.003,0.016] median max T 21.1 matched thr 29.3 FA@29.62 0.046 nees=80.1 nees_se=0.1339 max_abs_mean_innov=4.869e-09 ks_p=0.8453
+   C_ukf_s0.1_null              FA 0.014 [0.008,0.023] median max T 21.3 matched thr 30.0 FA@29.62 0.059 nees=80.19 nees_se=0.1368 max_abs_mean_innov=5.156e-09 ks_p=0.8147
+   D_ekf2_r0.02_s0.1_null       FA 0.011 [0.006,0.020] median max T 21.6 matched thr 30.0 FA@29.62 0.056 nees=79.91 nees_se=0.1386 max_abs_mean_innov=9.284e-09 ks_p=0.005056
+   D_ekf2_r0.02_s0_null         FA 0.008 [0.003,0.016] median max T 21.2 matched thr 29.1 FA@29.62 0.040 nees=79.86 nees_se=0.137 max_abs_mean_innov=4.797e-09 ks_p=0.878
+   D_ekf2_r0.5_s0.1_null        FA 0.010 [0.005,0.018] median max T 21.0 matched thr 29.3 FA@29.62 0.048 nees=80.03 nees_se=0.1368 max_abs_mean_innov=6.846e-09 ks_p=0.8774
+   D_ekf2_r0.5_s0_null          FA 0.014 [0.008,0.023] median max T 21.0 matched thr 29.3 FA@29.62 0.048 nees=80.1 nees_se=0.1343 max_abs_mean_innov=4.608e-09 ks_p=0.5065
+   D_lkf_r0.02_s0.1_null        FA 1.000 [0.996,1.000] median max T 223.7 matched thr 334.9 FA@29.62 1.000 nees=5983 nees_se=30.88 max_abs_mean_innov=3.57e-08 ks_p=0
+   D_lkf_r0.02_s0_null          FA 0.009 [0.004,0.017] median max T 21.1 matched thr 29.2 FA@29.62 0.039 nees=79.94 nees_se=0.1373 max_abs_mean_innov=4.636e-09 ks_p=0.9285
+   D_lkf_r0.5_s0.1_null         FA 1.000 [0.996,1.000] median max T 148.1 matched thr 226.7 FA@29.62 1.000 nees=5646 nees_se=30.7 max_abs_mean_innov=1.186e-08 ks_p=0
+   D_lkf_r0.5_s0_null           FA 0.014 [0.008,0.023] median max T 21.0 matched thr 29.3 FA@29.62 0.049 nees=80.16 nees_se=0.1345 max_abs_mean_innov=5.877e-09 ks_p=0.5256
+   D_lkf_star_r0.02_s0.1_null   FA 0.011 [0.006,0.020] median max T 21.6 matched thr 30.1 FA@29.62 0.056 nees=79.95 nees_se=0.1385 max_abs_mean_innov=9.539e-09 ks_p=0.00485
+   D_lkf_star_r0.5_s0.1_null    FA 0.010 [0.005,0.018] median max T 21.0 matched thr 29.3 FA@29.62 0.048 nees=80.07 nees_se=0.137 max_abs_mean_innov=6.787e-09 ks_p=0.9167
+   E_ekf2_null                  FA 0.017 [0.010,0.027] median max T 21.3 matched thr 29.9 FA@29.62 0.055 nees=80.17 nees_se=0.1461 max_abs_mean_innov=5.546e-08 ks_p=0.2697
+   E_lkf_null                   FA 0.019 [0.011,0.030] median max T 21.3 matched thr 30.0 FA@29.62 0.057 nees=80.17 nees_se=0.1462 max_abs_mean_innov=4.953e-08 ks_p=0.227
+   F_ekf1_R1e-05_q1             FA 0.013 [0.007,0.022] median max T 21.0 matched thr 29.7 FA@29.62 0.051 fa_raw=0.013 nees=80 nees_se=0.1645 max_abs_mean_innov=8.571e-06 ks_p=0.3166
+   F_ekf1_R1e-05_q10            FA 0.012 [0.006,0.021] median max T 21.4 matched thr 29.3 FA@29.62 0.044 fa_raw=0.012 nees=79.84 nees_se=0.1668 max_abs_mean_innov=8.433e-06 ks_p=0.3183
+   F_ekf1_R1e-05_q3             FA 0.008 [0.003,0.016] median max T 21.2 matched thr 29.1 FA@29.62 0.046 fa_raw=0.008 nees=80.07 nees_se=0.1607 max_abs_mean_innov=1.192e-05 ks_p=0.6706
+   F_ekf1_R1e-05_q30            FA 0.016 [0.009,0.026] median max T 20.8 matched thr 29.8 FA@29.62 0.052 fa_raw=0.016 nees=79.77 nees_se=0.1702 max_abs_mean_innov=6.553e-06 ks_p=0.03841
+   F_ekf1_R1e-08_q1             FA 0.017 [0.010,0.027] median max T 21.0 matched thr 30.0 FA@29.62 0.058 fa_raw=0.017 nees=80.37 nees_se=0.1563 max_abs_mean_innov=4.401e-07 ks_p=0.4869
+   F_ekf1_R1e-08_q10            FA 0.013 [0.007,0.022] median max T 21.3 matched thr 29.6 FA@29.62 0.050 fa_raw=0.011 nees=79.94 nees_se=0.1612 max_abs_mean_innov=3.511e-07 ks_p=0.8446
+   F_ekf1_R1e-08_q3             FA 0.012 [0.006,0.021] median max T 21.1 matched thr 29.7 FA@29.62 0.051 fa_raw=0.012 nees=79.79 nees_se=0.1572 max_abs_mean_innov=4.027e-07 ks_p=0.9665
+   F_ekf1_R1e-08_q30            FA 0.011 [0.006,0.020] median max T 21.1 matched thr 29.6 FA@29.62 0.051 fa_raw=0.012 nees=79.87 nees_se=0.1585 max_abs_mean_innov=5.02e-07 ks_p=0.7884
+   F_ekf1_R1e-10_q1             FA 0.009 [0.004,0.017] median max T 20.9 matched thr 29.4 FA@29.62 0.046 fa_raw=0.009 nees=80.07 nees_se=0.139 max_abs_mean_innov=5.135e-08 ks_p=0.4577
+   F_ekf1_R1e-10_q10            FA 0.010 [0.005,0.018] median max T 21.1 matched thr 29.8 FA@29.62 0.051 fa_raw=0.009 nees=80.21 nees_se=0.1427 max_abs_mean_innov=1.164e-07 ks_p=0.6989
+   F_ekf1_R1e-10_q3             FA 0.014 [0.008,0.023] median max T 21.5 matched thr 30.0 FA@29.62 0.058 fa_raw=0.014 nees=80.05 nees_se=0.1437 max_abs_mean_innov=4.982e-08 ks_p=0.02672
+   F_ekf1_R1e-10_q30            FA 0.017 [0.010,0.027] median max T 21.3 matched thr 29.9 FA@29.62 0.058 fa_raw=0.01 nees=81.14 nees_se=0.1592 max_abs_mean_innov=3.263e-07 ks_p=0.2255
+   F_ekf1_R1e-12_q1             FA 0.013 [0.007,0.022] median max T 21.1 matched thr 29.3 FA@29.62 0.047 fa_raw=0.013 nees=80.08 nees_se=0.1408 max_abs_mean_innov=5.444e-09 ks_p=0.4828
+   F_ekf1_R1e-12_q10            FA 0.023 [0.015,0.034] median max T 21.5 matched thr 30.7 FA@29.62 0.065 fa_raw=0.015 nees=81.78 nees_se=0.7604 max_abs_mean_innov=4.322e-08 ks_p=0.002553
+   F_ekf1_R1e-12_q3             FA 0.012 [0.006,0.021] median max T 21.1 matched thr 30.1 FA@29.62 0.057 fa_raw=0.012 nees=79.99 nees_se=0.1367 max_abs_mean_innov=1.289e-08 ks_p=0.6578
+   F_ekf1_R1e-12_q30            FA 0.191 [0.167,0.217] median max T 26.0 matched thr 43.8 FA@29.62 0.319 fa_raw=0.032 nees=190.7 nees_se=7.734 max_abs_mean_innov=9.028e-08 ks_p=3.019e-122
+   F_ekf2_R1e-05_q1             FA 0.013 [0.007,0.022] median max T 21.0 matched thr 29.7 FA@29.62 0.051 fa_raw=0.013 nees=80 nees_se=0.1645 max_abs_mean_innov=8.571e-06 ks_p=0.3166
+   F_ekf2_R1e-05_q10            FA 0.012 [0.006,0.021] median max T 21.4 matched thr 29.3 FA@29.62 0.044 fa_raw=0.012 nees=79.84 nees_se=0.1668 max_abs_mean_innov=8.433e-06 ks_p=0.3183
+   F_ekf2_R1e-05_q3             FA 0.008 [0.003,0.016] median max T 21.2 matched thr 29.1 FA@29.62 0.046 fa_raw=0.008 nees=80.07 nees_se=0.1607 max_abs_mean_innov=1.192e-05 ks_p=0.6706
+   F_ekf2_R1e-05_q30            FA 0.016 [0.009,0.026] median max T 20.8 matched thr 29.8 FA@29.62 0.052 fa_raw=0.016 nees=79.77 nees_se=0.1702 max_abs_mean_innov=6.552e-06 ks_p=0.03841
+   F_ekf2_R1e-08_q1             FA 0.017 [0.010,0.027] median max T 21.0 matched thr 30.0 FA@29.62 0.058 fa_raw=0.017 nees=80.37 nees_se=0.1563 max_abs_mean_innov=4.369e-07 ks_p=0.468
+   F_ekf2_R1e-08_q10            FA 0.013 [0.007,0.022] median max T 21.3 matched thr 29.7 FA@29.62 0.051 fa_raw=0.011 nees=79.94 nees_se=0.1611 max_abs_mean_innov=3.539e-07 ks_p=0.8275
+   F_ekf2_R1e-08_q3             FA 0.012 [0.006,0.021] median max T 21.1 matched thr 29.7 FA@29.62 0.051 fa_raw=0.012 nees=79.79 nees_se=0.1572 max_abs_mean_innov=4.035e-07 ks_p=0.9721
+   F_ekf2_R1e-08_q30            FA 0.011 [0.006,0.020] median max T 21.1 matched thr 29.6 FA@29.62 0.050 fa_raw=0.012 nees=79.85 nees_se=0.1581 max_abs_mean_innov=4.002e-07 ks_p=0.7546
+   F_ekf2_R1e-10_q1             FA 0.009 [0.004,0.017] median max T 20.9 matched thr 29.4 FA@29.62 0.045 fa_raw=0.009 nees=80.07 nees_se=0.139 max_abs_mean_innov=5.415e-08 ks_p=0.4373
+   F_ekf2_R1e-10_q10            FA 0.010 [0.005,0.018] median max T 21.1 matched thr 29.8 FA@29.62 0.053 fa_raw=0.01 nees=80.16 nees_se=0.1419 max_abs_mean_innov=3.289e-08 ks_p=0.7392
+   F_ekf2_R1e-10_q3             FA 0.014 [0.008,0.023] median max T 21.4 matched thr 30.1 FA@29.62 0.059 fa_raw=0.013 nees=80.04 nees_se=0.1436 max_abs_mean_innov=4.137e-08 ks_p=0.0391
+   F_ekf2_R1e-10_q30            FA 0.014 [0.008,0.023] median max T 21.3 matched thr 30.1 FA@29.62 0.061 fa_raw=0.019 nees=80.5 nees_se=0.1486 max_abs_mean_innov=4.42e-08 ks_p=0.1346
+   F_ekf2_R1e-12_q1             FA 0.013 [0.007,0.022] median max T 21.1 matched thr 29.3 FA@29.62 0.048 fa_raw=0.013 nees=80.08 nees_se=0.1408 max_abs_mean_innov=5.349e-09 ks_p=0.3667
+   F_ekf2_R1e-12_q10            FA 0.022 [0.014,0.033] median max T 21.4 matched thr 30.4 FA@29.62 0.058 fa_raw=0.017 nees=80.97 nees_se=0.4115 max_abs_mean_innov=2.405e-09 ks_p=0.1433
+   F_ekf2_R1e-12_q3             FA 0.012 [0.006,0.021] median max T 21.1 matched thr 30.0 FA@29.62 0.054 fa_raw=0.012 nees=79.99 nees_se=0.1366 max_abs_mean_innov=6.171e-09 ks_p=0.882
+   F_ekf2_R1e-12_q30            FA 0.333 [0.304,0.363] median max T 28.9 matched thr 50.7 FA@29.62 0.472 fa_raw=0.09 nees=206.8 nees_se=9.633 max_abs_mean_innov=6.987e-08 ks_p=1.845e-210
+   F_lkf_R1e-05_q1              FA 0.013 [0.007,0.022] median max T 21.0 matched thr 29.7 FA@29.62 0.051 fa_raw=0.013 nees=80 nees_se=0.1645 max_abs_mean_innov=8.587e-06 ks_p=0.3183
+   F_lkf_R1e-05_q10             FA 0.012 [0.006,0.021] median max T 21.4 matched thr 29.3 FA@29.62 0.044 fa_raw=0.012 nees=79.84 nees_se=0.1668 max_abs_mean_innov=8.275e-06 ks_p=0.3397
+   F_lkf_R1e-05_q3              FA 0.008 [0.003,0.016] median max T 21.2 matched thr 29.1 FA@29.62 0.046 fa_raw=0.008 nees=80.07 nees_se=0.1607 max_abs_mean_innov=1.2e-05 ks_p=0.6746
+   F_lkf_R1e-05_q30             FA 0.016 [0.009,0.026] median max T 20.8 matched thr 29.8 FA@29.62 0.052 fa_raw=0.016 nees=79.77 nees_se=0.1702 max_abs_mean_innov=6.715e-06 ks_p=0.03392
+   F_lkf_R1e-08_q1              FA 0.017 [0.010,0.027] median max T 21.0 matched thr 30.0 FA@29.62 0.057 fa_raw=0.017 nees=80.37 nees_se=0.1563 max_abs_mean_innov=4.269e-07 ks_p=0.4018
+   F_lkf_R1e-08_q10             FA 0.012 [0.006,0.021] median max T 21.3 matched thr 29.6 FA@29.62 0.050 fa_raw=0.012 nees=79.94 nees_se=0.1612 max_abs_mean_innov=7.441e-07 ks_p=0.8818
+   F_lkf_R1e-08_q3              FA 0.012 [0.006,0.021] median max T 21.1 matched thr 29.6 FA@29.62 0.051 fa_raw=0.012 nees=79.79 nees_se=0.1572 max_abs_mean_innov=5.206e-07 ks_p=0.994
+   F_lkf_R1e-08_q30             FA 0.011 [0.006,0.020] median max T 21.1 matched thr 29.8 FA@29.62 0.053 fa_raw=0.011 nees=79.87 nees_se=0.1583 max_abs_mean_innov=1.116e-06 ks_p=0.7032
+   F_lkf_R1e-10_q1              FA 0.010 [0.005,0.018] median max T 20.9 matched thr 29.4 FA@29.62 0.044 fa_raw=0.01 nees=80.07 nees_se=0.139 max_abs_mean_innov=5.917e-08 ks_p=0.3647
+   F_lkf_R1e-10_q10             FA 0.021 [0.013,0.032] median max T 21.3 matched thr 31.1 FA@29.62 0.076 fa_raw=0.021 nees=80.36 nees_se=0.1445 max_abs_mean_innov=2.508e-07 ks_p=0.261
+   F_lkf_R1e-10_q3              FA 0.015 [0.008,0.025] median max T 21.4 matched thr 30.5 FA@29.62 0.064 fa_raw=0.015 nees=80.05 nees_se=0.1438 max_abs_mean_innov=6.018e-08 ks_p=0.04217
+   F_lkf_R1e-10_q30             FA 0.134 [0.113,0.157] median max T 24.0 matched thr 41.6 FA@29.62 0.228 fa_raw=0.134 nees=82.38 nees_se=0.1607 max_abs_mean_innov=7.877e-07 ks_p=8.34e-53
+   F_lkf_R1e-12_q1              FA 0.012 [0.006,0.021] median max T 21.1 matched thr 29.6 FA@29.62 0.049 fa_raw=0.012 nees=80.16 nees_se=0.1412 max_abs_mean_innov=8.515e-09 ks_p=0.2988
+   F_lkf_R1e-12_q10             FA 0.076 [0.060,0.094] median max T 21.7 matched thr 37.9 FA@29.62 0.142 fa_raw=0.076 nees=88.39 nees_se=0.2139 max_abs_mean_innov=4.116e-08 ks_p=1.582e-12
+   F_lkf_R1e-12_q3              FA 0.015 [0.008,0.025] median max T 21.4 matched thr 30.1 FA@29.62 0.058 fa_raw=0.015 nees=80.76 nees_se=0.1392 max_abs_mean_innov=1.156e-08 ks_p=0.2286
+   F_lkf_R1e-12_q30             FA 0.388 [0.358,0.419] median max T 29.5 matched thr 86.8 FA@29.62 0.496 fa_raw=0.388 nees=157.6 nees_se=1.401 max_abs_mean_innov=1.18e-07 ks_p=5.763e-208
+   G_ekf2_a0.08_null            FA 0.001 [0.000,0.006] median max T 16.8 matched thr 23.7 FA@29.62 0.004 nees=172.8 nees_se=0.498 max_abs_mean_innov=4.582e-09 ks_p=1.648e-161
+   G_ekf2_a0.09_null            FA 0.008 [0.003,0.016] median max T 19.0 matched thr 27.3 FA@29.62 0.021 nees=103.3 nees_se=0.1836 max_abs_mean_innov=2.884e-09 ks_p=8.806e-46
+   G_ekf2_a0.11_null            FA 0.038 [0.027,0.052] median max T 23.4 matched thr 32.4 FA@29.62 0.117 nees=92.04 nees_se=0.1524 max_abs_mean_innov=4.14e-09 ks_p=5.077e-40
+   G_ekf2_a0.12_null            FA 0.086 [0.069,0.105] median max T 25.8 matched thr 35.8 FA@29.62 0.233 nees=131.3 nees_se=0.3082 max_abs_mean_innov=3.364e-09 ks_p=1.772e-135
+   H_ekf2_b0_null               FA 0.017 [0.010,0.027] median max T 21.3 matched thr 29.5 FA@29.62 0.049 fa_proj=0.015 nees=80.08 nees_se=0.04249 max_abs_mean_innov=1.623e-09 ks_p=0.2731
+   H_ekf2_b1e-05_null           FA 1.000 [0.996,1.000] median max T 62.0 matched thr 76.5 FA@29.62 1.000 fa_proj=0.017 nees=3513 nees_se=0.6377 max_abs_mean_innov=8.002e-07 ks_p=0
+   H_ekf2_b3e-06_null           FA 0.110 [0.091,0.131] median max T 26.7 matched thr 36.5 FA@29.62 0.284 fa_proj=0.006 nees=385 nees_se=0.1486 max_abs_mean_innov=2.699e-07 ks_p=2.181e-180
+   I_ekf2_Sw0.8_null            FA 0.000 [0.000,0.004] median max T 17.1 matched thr 24.1 FA@29.62 0.005 nees=65.74 nees_se=0.03277 max_abs_mean_innov=1.517e-09 ks_p=3.292e-174
+   I_ekf2_Sw1.2_null            FA 0.078 [0.062,0.096] median max T 25.4 matched thr 35.7 FA@29.62 0.200 nees=94.19 nees_se=0.04985 max_abs_mean_innov=1.492e-09 ks_p=2.151e-113
+   I_ekf2_Sw1.5_null            FA 0.338 [0.309,0.368] median max T 30.9 matched thr 43.4 FA@29.62 0.582 nees=115.6 nees_se=0.06306 max_abs_mean_innov=1.676e-09 ks_p=0
+   I_ekf2_T0.9_null             FA 0.016 [0.009,0.026] median max T 22.5 matched thr 30.9 FA@29.62 0.077 nees=82.08 nees_se=0.04484 max_abs_mean_innov=1.477e-09 ks_p=5.423e-17
+   I_ekf2_T1.1_null             FA 0.002 [0.000,0.007] median max T 19.8 matched thr 27.2 FA@29.62 0.023 nees=78.2 nees_se=0.03872 max_abs_mean_innov=2.252e-09 ks_p=7.524e-21
+   I_ekf2_T1.5_null             FA 0.000 [0.000,0.004] median max T 16.1 matched thr 21.8 FA@29.62 0.001 nees=73.19 nees_se=0.03525 max_abs_mean_innov=1.044e-09 ks_p=1.369e-284
+   I_ekf2_cd0.5_null            FA 0.641 [0.610,0.671] median max T 36.3 matched thr 52.0 FA@29.62 0.828 nees=138.8 nees_se=0.09422 max_abs_mean_innov=1.688e-09 ks_p=0
+   I_ekf2_cd2_null              FA 0.000 [0.000,0.004] median max T 12.8 matched thr 17.7 FA@29.62 0.000 nees=49.48 nees_se=0.02275 max_abs_mean_innov=1.33e-09 ks_p=0
+   J_ekf1_null                  FA 0.013 [0.007,0.022] median max T 21.8 matched thr 30.0 FA@29.62 0.057 nees=80.16 nees_se=0.1366 max_abs_mean_innov=3.43e-08 ks_p=3.741e-05
+   J_ekf2_null                  FA 0.007 [0.003,0.014] median max T 21.3 matched thr 29.5 FA@29.62 0.049 nees=80.09 nees_se=0.1364 max_abs_mean_innov=4.932e-09 ks_p=0.8507
+   J_ekf2_s0.05_null            FA 0.015 [0.008,0.025] median max T 21.1 matched thr 29.7 FA@29.62 0.051 nees=79.94 nees_se=0.1295 max_abs_mean_innov=4.414e-09 ks_p=0.9984
+   J_lkf_null                   FA 0.007 [0.003,0.014] median max T 21.3 matched thr 29.5 FA@29.62 0.050 nees=80.21 nees_se=0.1367 max_abs_mean_innov=4.869e-09 ks_p=0.8198
+   J_lkf_s0.05_null             FA 1.000 [0.996,1.000] median max T 1570.2 matched thr 2401.6 FA@29.62 1.000 nees=6556 nees_se=36.81 max_abs_mean_innov=1.752e-08 ks_p=0
+   J_lkf_star_s0.05_null        FA 0.014 [0.008,0.023] median max T 21.1 matched thr 29.6 FA@29.62 0.047 nees=80.02 nees_se=0.1296 max_abs_mean_innov=4.179e-09 ks_p=0.9874
+EVENT RUNS (P_D at the Bonferroni threshold, at the matched 5% threshold, delay [s])
+   A_ekf1_10                    P_D 1.000 [0.994,1.000] matched 1.000 delay 0.56 (0.42-0.72) | M5:0.97/0.59 M15:1.00/0.32 M25:1.00/0.40 M50:1.00/0.56 M100:1.00/0.80 M150:1.00/0.99
+   A_ekf1_100                   P_D 1.000 [0.994,1.000] matched 1.000 delay 0.12 (0.10-0.12) | M5:1.00/0.06 M15:1.00/0.08 M25:1.00/0.10 M50:1.00/0.12 M100:1.00/0.14 M150:1.00/0.14
+   A_ekf1_12.5                  P_D 1.000 [0.994,1.000] matched 1.000 delay 0.46 (0.34-0.56) | M5:1.00/0.26 M15:1.00/0.28 M25:1.00/0.34 M50:1.00/0.46 M100:1.00/0.64 M150:1.00/0.80
+   A_ekf1_15                    P_D 1.000 [0.994,1.000] matched 1.000 delay 0.38 (0.28-0.48) | M5:1.00/0.18 M15:1.00/0.24 M25:1.00/0.30 M50:1.00/0.38 M100:1.00/0.52 M150:1.00/0.64
+   A_ekf1_2.5                   P_D 0.172 [0.142,0.204] matched 0.387 delay 2.60 (1.02-4.38) | M5:0.07/1.98 M15:0.10/2.38 M25:0.10/2.58 M50:0.17/2.60 M100:0.30/2.62 M150:0.40/3.11
+   A_ekf1_20                    P_D 1.000 [0.994,1.000] matched 1.000 delay 0.30 (0.24-0.38) | M5:1.00/0.14 M15:1.00/0.20 M25:1.00/0.24 M50:1.00/0.30 M100:1.00/0.40 M150:1.00/0.50
+   A_ekf1_200                   P_D 1.000 [0.994,1.000] matched 1.000 delay 0.08 (0.08-0.10) | M5:1.00/0.06 M15:1.00/0.06 M25:1.00/0.08 M50:1.00/0.08 M100:1.00/0.10 M150:1.00/0.10
+   A_ekf1_5                     P_D 0.980 [0.965,0.990] matched 0.998 delay 1.14 (0.78-3.08) | M5:0.23/2.16 M15:0.60/2.02 M25:0.82/1.66 M50:0.98/1.14 M100:1.00/1.58 M150:1.00/1.98
+   A_ekf1_50                    P_D 1.000 [0.994,1.000] matched 1.000 delay 0.16 (0.14-0.18) | M5:1.00/0.10 M15:1.00/0.12 M25:1.00/0.14 M50:1.00/0.16 M100:1.00/0.20 M150:1.00/0.22
+   A_ekf1_7.5                   P_D 1.000 [0.994,1.000] matched 1.000 delay 0.74 (0.52-0.96) | M5:0.61/1.46 M15:1.00/0.56 M25:1.00/0.52 M50:1.00/0.74 M100:1.00/1.04 M150:1.00/1.28
+   A_ekf2_10                    P_D 1.000 [0.994,1.000] matched 1.000 delay 0.56 (0.42-0.72) | M5:0.97/0.59 M15:1.00/0.32 M25:1.00/0.40 M50:1.00/0.56 M100:1.00/0.80 M150:1.00/0.99
+   A_ekf2_100                   P_D 1.000 [0.994,1.000] matched 1.000 delay 0.12 (0.10-0.12) | M5:1.00/0.06 M15:1.00/0.08 M25:1.00/0.10 M50:1.00/0.12 M100:1.00/0.14 M150:1.00/0.14
+   A_ekf2_12.5                  P_D 1.000 [0.994,1.000] matched 1.000 delay 0.46 (0.34-0.56) | M5:1.00/0.26 M15:1.00/0.28 M25:1.00/0.34 M50:1.00/0.46 M100:1.00/0.64 M150:1.00/0.80
+   A_ekf2_15                    P_D 1.000 [0.994,1.000] matched 1.000 delay 0.38 (0.28-0.48) | M5:1.00/0.18 M15:1.00/0.24 M25:1.00/0.30 M50:1.00/0.38 M100:1.00/0.52 M150:1.00/0.63
+   A_ekf2_2.5                   P_D 0.170 [0.141,0.202] matched 0.388 delay 2.60 (1.02-4.40) | M5:0.08/1.98 M15:0.10/2.38 M25:0.11/2.64 M50:0.17/2.60 M100:0.30/2.64 M150:0.41/3.11
+   A_ekf2_20                    P_D 1.000 [0.994,1.000] matched 1.000 delay 0.30 (0.24-0.38) | M5:1.00/0.14 M15:1.00/0.20 M25:1.00/0.24 M50:1.00/0.30 M100:1.00/0.40 M150:1.00/0.50
+   A_ekf2_200                   P_D 1.000 [0.994,1.000] matched 1.000 delay 0.08 (0.08-0.10) | M5:1.00/0.06 M15:1.00/0.06 M25:1.00/0.08 M50:1.00/0.08 M100:1.00/0.10 M150:1.00/0.10
+   A_ekf2_5                     P_D 0.980 [0.965,0.990] matched 0.998 delay 1.14 (0.78-3.08) | M5:0.23/2.16 M15:0.60/2.02 M25:0.82/1.64 M50:0.98/1.14 M100:1.00/1.58 M150:1.00/1.98
+   A_ekf2_50                    P_D 1.000 [0.994,1.000] matched 1.000 delay 0.16 (0.14-0.18) | M5:1.00/0.10 M15:1.00/0.12 M25:1.00/0.14 M50:1.00/0.16 M100:1.00/0.20 M150:1.00/0.22
+   A_ekf2_7.5                   P_D 1.000 [0.994,1.000] matched 1.000 delay 0.74 (0.52-0.96) | M5:0.62/1.42 M15:1.00/0.56 M25:1.00/0.52 M50:1.00/0.74 M100:1.00/1.04 M150:1.00/1.28
+   A_lkf_10                     P_D 1.000 [0.994,1.000] matched 1.000 delay 0.54 (0.42-0.70) | M5:0.98/0.52 M15:1.00/0.32 M25:1.00/0.40 M50:1.00/0.54 M100:1.00/0.78 M150:1.00/0.96
+   A_lkf_100                    P_D 1.000 [0.994,1.000] matched 1.000 delay 0.12 (0.10-0.12) | M5:1.00/0.06 M15:1.00/0.08 M25:1.00/0.10 M50:1.00/0.12 M100:1.00/0.14 M150:1.00/0.14
+   A_lkf_12.5                   P_D 1.000 [0.994,1.000] matched 1.000 delay 0.44 (0.34-0.56) | M5:1.00/0.24 M15:1.00/0.26 M25:1.00/0.32 M50:1.00/0.44 M100:1.00/0.62 M150:1.00/0.76
+   A_lkf_15                     P_D 1.000 [0.994,1.000] matched 1.000 delay 0.38 (0.28-0.48) | M5:1.00/0.18 M15:1.00/0.24 M25:1.00/0.28 M50:1.00/0.38 M100:1.00/0.52 M150:1.00/0.60
+   A_lkf_2.5                    P_D 0.180 [0.150,0.213] matched 0.415 delay 2.55 (1.01-4.39) | M5:0.08/2.00 M15:0.11/2.62 M25:0.11/2.58 M50:0.18/2.55 M100:0.31/2.60 M150:0.42/3.04
+   A_lkf_20                     P_D 1.000 [0.994,1.000] matched 1.000 delay 0.30 (0.24-0.36) | M5:1.00/0.14 M15:1.00/0.20 M25:1.00/0.22 M50:1.00/0.30 M100:1.00/0.40 M150:1.00/0.48
+   A_lkf_200                    P_D 1.000 [0.994,1.000] matched 1.000 delay 0.08 (0.08-0.10) | M5:1.00/0.06 M15:1.00/0.06 M25:1.00/0.08 M50:1.00/0.08 M100:1.00/0.10 M150:1.00/0.10
+   A_lkf_5                      P_D 0.983 [0.970,0.992] matched 1.000 delay 1.10 (0.76-2.95) | M5:0.25/1.94 M15:0.64/1.86 M25:0.84/1.56 M50:0.98/1.10 M100:1.00/1.56 M150:1.00/1.94
+   A_lkf_50                     P_D 1.000 [0.994,1.000] matched 1.000 delay 0.16 (0.14-0.18) | M5:1.00/0.10 M15:1.00/0.12 M25:1.00/0.14 M50:1.00/0.16 M100:1.00/0.20 M150:1.00/0.22
+   A_lkf_7.5                    P_D 1.000 [0.994,1.000] matched 1.000 delay 0.72 (0.50-0.94) | M5:0.67/1.30 M15:1.00/0.52 M25:1.00/0.52 M50:1.00/0.72 M100:1.00/1.04 M150:1.00/1.26
+   A_lkf_star_5                 P_D 0.983 [0.970,0.992] matched 1.000 delay 1.10 (0.76-2.95) | M5:0.25/1.94 M15:0.64/1.86 M25:0.84/1.56 M50:0.98/1.10 M100:1.00/1.56 M150:1.00/1.94
+   A_ukf_10                     P_D 1.000 [0.994,1.000] matched 1.000 delay 0.56 (0.42-0.72) | M5:0.97/0.59 M15:1.00/0.32 M25:1.00/0.40 M50:1.00/0.56 M100:1.00/0.80 M150:1.00/0.99
+   A_ukf_100                    P_D 1.000 [0.994,1.000] matched 1.000 delay 0.12 (0.10-0.12) | M5:1.00/0.06 M15:1.00/0.08 M25:1.00/0.10 M50:1.00/0.12 M100:1.00/0.14 M150:1.00/0.14
+   A_ukf_12.5                   P_D 1.000 [0.994,1.000] matched 1.000 delay 0.46 (0.34-0.56) | M5:1.00/0.26 M15:1.00/0.28 M25:1.00/0.34 M50:1.00/0.46 M100:1.00/0.64 M150:1.00/0.80
+   A_ukf_15                     P_D 1.000 [0.994,1.000] matched 1.000 delay 0.38 (0.28-0.48) | M5:1.00/0.18 M15:1.00/0.24 M25:1.00/0.30 M50:1.00/0.38 M100:1.00/0.52 M150:1.00/0.63
+   A_ukf_2.5                    P_D 0.170 [0.141,0.202] matched 0.388 delay 2.60 (1.02-4.40) | M5:0.08/1.98 M15:0.10/2.38 M25:0.11/2.64 M50:0.17/2.60 M100:0.30/2.64 M150:0.41/3.11
+   A_ukf_20                     P_D 1.000 [0.994,1.000] matched 1.000 delay 0.30 (0.24-0.38) | M5:1.00/0.14 M15:1.00/0.20 M25:1.00/0.24 M50:1.00/0.30 M100:1.00/0.40 M150:1.00/0.50
+   A_ukf_200                    P_D 1.000 [0.994,1.000] matched 1.000 delay 0.08 (0.08-0.10) | M5:1.00/0.06 M15:1.00/0.06 M25:1.00/0.08 M50:1.00/0.08 M100:1.00/0.10 M150:1.00/0.10
+   A_ukf_5                      P_D 0.980 [0.965,0.990] matched 0.998 delay 1.14 (0.78-3.08) | M5:0.23/2.16 M15:0.60/2.02 M25:0.82/1.64 M50:0.98/1.14 M100:1.00/1.58 M150:1.00/1.98
+   A_ukf_50                     P_D 1.000 [0.994,1.000] matched 1.000 delay 0.16 (0.14-0.18) | M5:1.00/0.10 M15:1.00/0.12 M25:1.00/0.14 M50:1.00/0.16 M100:1.00/0.20 M150:1.00/0.22
+   A_ukf_7.5                    P_D 1.000 [0.994,1.000] matched 1.000 delay 0.74 (0.52-0.96) | M5:0.62/1.42 M15:1.00/0.56 M25:1.00/0.52 M50:1.00/0.74 M100:1.00/1.04 M150:1.00/1.28
+   C_ekf1_s0.05_10              P_D 1.000 [0.994,1.000] matched 1.000 delay 0.54 (0.38-0.70) | M5:0.97/0.60 M15:1.00/0.30 M25:1.00/0.38 M50:1.00/0.54 M100:1.00/0.76 M150:1.00/0.94
+   C_ekf1_s0.05_100             P_D 1.000 [0.994,1.000] matched 1.000 delay 0.10 (0.08-0.10) | M5:1.00/0.06 M15:1.00/0.06 M25:1.00/0.08 M50:1.00/0.10 M100:1.00/0.12 M150:1.00/0.12
+   C_ekf1_s0.05_20              P_D 1.000 [0.994,1.000] matched 1.000 delay 0.28 (0.22-0.34) | M5:1.00/0.12 M15:1.00/0.18 M25:1.00/0.20 M50:1.00/0.28 M100:1.00/0.38 M150:1.00/0.48
+   C_ekf1_s0.05_5               P_D 0.982 [0.967,0.991] matched 1.000 delay 1.08 (0.74-2.94) | M5:0.24/2.53 M15:0.56/1.78 M25:0.79/1.60 M50:0.98/1.08 M100:1.00/1.54 M150:1.00/1.92
+   C_ekf1_s0.1_10               P_D 1.000 [0.994,1.000] matched 1.000 delay 0.52 (0.36-0.68) | M5:0.96/0.54 M15:1.00/0.28 M25:1.00/0.36 M50:1.00/0.52 M100:1.00/0.76 M150:1.00/0.94
+   C_ekf1_s0.1_100              P_D 1.000 [0.994,1.000] matched 1.000 delay 0.08 (0.06-0.10) | M5:1.00/0.04 M15:1.00/0.06 M25:1.00/0.08 M50:1.00/0.08 M100:1.00/0.10 M150:1.00/0.12
+   C_ekf1_s0.1_20               P_D 1.000 [0.994,1.000] matched 1.000 delay 0.26 (0.20-0.34) | M5:1.00/0.10 M15:1.00/0.16 M25:1.00/0.20 M50:1.00/0.26 M100:1.00/0.38 M150:1.00/0.46
+   C_ekf1_s0.1_5                P_D 0.980 [0.965,0.990] matched 0.998 delay 1.06 (0.72-2.68) | M5:0.21/1.98 M15:0.57/1.86 M25:0.82/1.64 M50:0.98/1.06 M100:1.00/1.54 M150:1.00/1.92
+   C_ekf2_s-0.025_5             P_D 0.983 [0.970,0.992] matched 1.000 delay 1.16 (0.82-3.12) | M5:0.22/1.86 M15:0.55/1.64 M25:0.83/1.52 M50:0.98/1.16 M100:1.00/1.62 M150:1.00/2.00
+   C_ekf2_s-0.05_5              P_D 0.977 [0.961,0.987] matched 0.995 delay 1.22 (0.84-2.97) | M5:0.22/2.23 M15:0.57/1.88 M25:0.82/1.58 M50:0.98/1.22 M100:1.00/1.67 M150:1.00/2.04
+   C_ekf2_s0.01_5               P_D 0.973 [0.957,0.985] matched 0.997 delay 1.10 (0.76-3.02) | M5:0.23/2.28 M15:0.57/1.82 M25:0.82/1.54 M50:0.97/1.10 M100:1.00/1.60 M150:1.00/2.00
+   C_ekf2_s0.02_5               P_D 0.982 [0.967,0.991] matched 0.998 delay 1.08 (0.74-2.78) | M5:0.23/2.43 M15:0.62/1.76 M25:0.84/1.52 M50:0.98/1.08 M100:1.00/1.52 M150:1.00/1.94
+   C_ekf2_s0.05_10              P_D 1.000 [0.994,1.000] matched 1.000 delay 0.54 (0.38-0.70) | M5:0.97/0.60 M15:1.00/0.30 M25:1.00/0.38 M50:1.00/0.54 M100:1.00/0.76 M150:1.00/0.94
+   C_ekf2_s0.05_100             P_D 1.000 [0.994,1.000] matched 1.000 delay 0.10 (0.08-0.10) | M5:1.00/0.06 M15:1.00/0.06 M25:1.00/0.08 M50:1.00/0.10 M100:1.00/0.12 M150:1.00/0.12
+   C_ekf2_s0.05_20              P_D 1.000 [0.994,1.000] matched 1.000 delay 0.28 (0.22-0.34) | M5:1.00/0.12 M15:1.00/0.18 M25:1.00/0.20 M50:1.00/0.28 M100:1.00/0.38 M150:1.00/0.48
+   C_ekf2_s0.05_5               P_D 0.982 [0.967,0.991] matched 1.000 delay 1.08 (0.74-2.94) | M5:0.24/2.52 M15:0.56/1.78 M25:0.79/1.59 M50:0.98/1.08 M100:1.00/1.54 M150:1.00/1.92
+   C_ekf2_s0.1_10               P_D 1.000 [0.994,1.000] matched 1.000 delay 0.52 (0.36-0.68) | M5:0.96/0.54 M15:1.00/0.28 M25:1.00/0.36 M50:1.00/0.52 M100:1.00/0.76 M150:1.00/0.94
+   C_ekf2_s0.1_100              P_D 1.000 [0.994,1.000] matched 1.000 delay 0.08 (0.06-0.10) | M5:1.00/0.04 M15:1.00/0.06 M25:1.00/0.08 M50:1.00/0.08 M100:1.00/0.10 M150:1.00/0.12
+   C_ekf2_s0.1_20               P_D 1.000 [0.994,1.000] matched 1.000 delay 0.26 (0.20-0.34) | M5:1.00/0.10 M15:1.00/0.16 M25:1.00/0.20 M50:1.00/0.26 M100:1.00/0.38 M150:1.00/0.46
+   C_ekf2_s0.1_5                P_D 0.980 [0.965,0.990] matched 0.998 delay 1.06 (0.72-2.68) | M5:0.21/1.98 M15:0.57/1.86 M25:0.82/1.64 M50:0.98/1.06 M100:1.00/1.54 M150:1.00/1.92
+   C_lkf_s-0.025_5              P_D 0.000 [0.000,0.006] matched 0.343 delay nan (nan-nan) | M5:0.00/nan M15:0.00/nan M25:0.00/nan M50:0.00/nan M100:0.00/nan M150:0.00/nan
+   C_lkf_s-0.05_5               P_D 0.000 [0.000,0.006] matched 0.208 delay nan (nan-nan) | M5:0.00/nan M15:0.00/nan M25:0.00/nan M50:0.00/nan M100:0.00/nan M150:0.00/0.00
+   C_lkf_s0.01_5                P_D 1.000 [0.994,1.000] matched 1.000 delay 0.76 (0.42-1.10) | M5:0.92/1.13 M15:1.00/0.54 M25:1.00/0.54 M50:1.00/0.76 M100:1.00/1.14 M150:1.00/1.40
+   C_lkf_s0.02_5                P_D 1.000 [0.994,1.000] matched 0.998 delay 0.50 (0.06-0.82) | M5:1.00/0.32 M15:1.00/0.30 M25:1.00/0.36 M50:1.00/0.50 M100:1.00/0.72 M150:1.00/0.93
+   C_lkf_s0.05_10               P_D 1.000 [0.994,1.000] matched 1.000 delay 0.00 (0.00-0.22) | M5:1.00/0.06 M15:1.00/0.00 M25:1.00/0.00 M50:1.00/0.00 M100:1.00/0.00 M150:1.00/0.00
+   C_lkf_s0.05_100              P_D 1.000 [0.994,1.000] matched 1.000 delay 0.00 (0.00-0.08) | M5:1.00/0.04 M15:1.00/0.00 M25:1.00/0.00 M50:1.00/0.00 M100:1.00/0.00 M150:1.00/0.00
+   C_lkf_s0.05_20               P_D 1.000 [0.994,1.000] matched 1.000 delay 0.00 (0.00-0.14) | M5:1.00/0.06 M15:1.00/0.00 M25:1.00/0.00 M50:1.00/0.00 M100:1.00/0.00 M150:1.00/0.00
+   C_lkf_s0.05_5                P_D 1.000 [0.994,1.000] matched 0.998 delay 0.00 (0.00-0.30) | M5:1.00/0.06 M15:1.00/0.00 M25:1.00/0.00 M50:1.00/0.00 M100:1.00/0.00 M150:1.00/0.00
+   C_lkf_s0.1_10                P_D 1.000 [0.994,1.000] matched 1.000 delay 0.00 (0.00-0.00) | M5:1.00/0.00 M15:1.00/0.00 M25:1.00/0.00 M50:1.00/0.00 M100:1.00/0.00 M150:1.00/0.00
+   C_lkf_s0.1_100               P_D 1.000 [0.994,1.000] matched 1.000 delay 0.00 (0.00-0.00) | M5:1.00/0.00 M15:1.00/0.00 M25:1.00/0.00 M50:1.00/0.00 M100:1.00/0.00 M150:1.00/0.00
+   C_lkf_s0.1_20                P_D 1.000 [0.994,1.000] matched 1.000 delay 0.00 (0.00-0.00) | M5:1.00/0.00 M15:1.00/0.00 M25:1.00/0.00 M50:1.00/0.00 M100:1.00/0.00 M150:1.00/0.00
+   C_lkf_s0.1_5                 P_D 1.000 [0.994,1.000] matched 1.000 delay 0.00 (0.00-0.00) | M5:1.00/0.00 M15:1.00/0.00 M25:1.00/0.00 M50:1.00/0.00 M100:1.00/0.00 M150:1.00/0.00
+   C_lkf_star_s-0.025_5         P_D 0.985 [0.972,0.993] matched 0.998 delay 1.10 (0.74-2.74) | M5:0.28/1.70 M15:0.67/1.50 M25:0.89/1.29 M50:0.98/1.10 M100:1.00/1.56 M150:1.00/1.92
+   C_lkf_star_s-0.05_5          P_D 0.952 [0.931,0.967] matched 0.990 delay 1.36 (0.88-3.22) | M5:0.17/2.44 M15:0.47/2.04 M25:0.72/1.84 M50:0.95/1.36 M100:1.00/1.72 M150:1.00/2.12
+   C_lkf_star_s0.01_5           P_D 0.973 [0.957,0.985] matched 0.997 delay 1.08 (0.76-2.85) | M5:0.26/2.16 M15:0.61/1.84 M25:0.85/1.46 M50:0.97/1.08 M100:1.00/1.58 M150:1.00/1.98
+   C_lkf_star_s0.02_5           P_D 0.988 [0.976,0.995] matched 1.000 delay 1.06 (0.72-2.80) | M5:0.25/2.33 M15:0.64/1.68 M25:0.86/1.48 M50:0.99/1.06 M100:1.00/1.52 M150:1.00/1.94
+   C_lkf_star_s0.05_10          P_D 1.000 [0.994,1.000] matched 1.000 delay 0.54 (0.38-0.68) | M5:0.97/0.54 M15:1.00/0.30 M25:1.00/0.38 M50:1.00/0.54 M100:1.00/0.74 M150:1.00/0.92
+   C_lkf_star_s0.05_100         P_D 1.000 [0.994,1.000] matched 1.000 delay 0.10 (0.08-0.10) | M5:1.00/0.06 M15:1.00/0.06 M25:1.00/0.08 M50:1.00/0.10 M100:1.00/0.12 M150:1.00/0.12
+   C_lkf_star_s0.05_20          P_D 1.000 [0.994,1.000] matched 1.000 delay 0.28 (0.20-0.34) | M5:1.00/0.12 M15:1.00/0.18 M25:1.00/0.20 M50:1.00/0.28 M100:1.00/0.38 M150:1.00/0.46
+   C_lkf_star_s0.05_5           P_D 0.985 [0.972,0.993] matched 1.000 delay 1.08 (0.74-2.92) | M5:0.25/2.49 M15:0.59/1.74 M25:0.81/1.50 M50:0.98/1.08 M100:1.00/1.54 M150:1.00/1.90
+   C_lkf_star_s0.1_10           P_D 1.000 [0.994,1.000] matched 1.000 delay 0.52 (0.36-0.66) | M5:0.97/0.52 M15:1.00/0.28 M25:1.00/0.36 M50:1.00/0.52 M100:1.00/0.76 M150:1.00/0.94
+   C_lkf_star_s0.1_100          P_D 1.000 [0.994,1.000] matched 1.000 delay 0.08 (0.06-0.10) | M5:1.00/0.04 M15:1.00/0.06 M25:1.00/0.08 M50:1.00/0.08 M100:1.00/0.10 M150:1.00/0.12
+   C_lkf_star_s0.1_20           P_D 1.000 [0.994,1.000] matched 1.000 delay 0.26 (0.20-0.34) | M5:1.00/0.10 M15:1.00/0.16 M25:1.00/0.20 M50:1.00/0.26 M100:1.00/0.38 M150:1.00/0.46
+   C_lkf_star_s0.1_5            P_D 0.980 [0.965,0.990] matched 0.998 delay 1.04 (0.72-2.66) | M5:0.22/1.94 M15:0.59/1.86 M25:0.84/1.62 M50:0.98/1.04 M100:1.00/1.54 M150:1.00/1.91
+   C_ukf_s0.05_10               P_D 1.000 [0.994,1.000] matched 1.000 delay 0.54 (0.38-0.70) | M5:0.97/0.60 M15:1.00/0.30 M25:1.00/0.38 M50:1.00/0.54 M100:1.00/0.76 M150:1.00/0.94
+   C_ukf_s0.05_100              P_D 1.000 [0.994,1.000] matched 1.000 delay 0.10 (0.08-0.10) | M5:1.00/0.06 M15:1.00/0.06 M25:1.00/0.08 M50:1.00/0.10 M100:1.00/0.12 M150:1.00/0.12
+   C_ukf_s0.05_20               P_D 1.000 [0.994,1.000] matched 1.000 delay 0.28 (0.22-0.34) | M5:1.00/0.12 M15:1.00/0.18 M25:1.00/0.20 M50:1.00/0.28 M100:1.00/0.38 M150:1.00/0.48
+   C_ukf_s0.05_5                P_D 0.982 [0.967,0.991] matched 1.000 delay 1.08 (0.74-2.94) | M5:0.24/2.52 M15:0.56/1.78 M25:0.79/1.59 M50:0.98/1.08 M100:1.00/1.54 M150:1.00/1.92
+   C_ukf_s0.1_10                P_D 1.000 [0.994,1.000] matched 1.000 delay 0.52 (0.36-0.68) | M5:0.96/0.54 M15:1.00/0.28 M25:1.00/0.36 M50:1.00/0.52 M100:1.00/0.76 M150:1.00/0.94
+   C_ukf_s0.1_100               P_D 1.000 [0.994,1.000] matched 1.000 delay 0.08 (0.06-0.10) | M5:1.00/0.04 M15:1.00/0.06 M25:1.00/0.08 M50:1.00/0.08 M100:1.00/0.10 M150:1.00/0.12
+   C_ukf_s0.1_20                P_D 1.000 [0.994,1.000] matched 1.000 delay 0.26 (0.20-0.34) | M5:1.00/0.10 M15:1.00/0.16 M25:1.00/0.20 M50:1.00/0.26 M100:1.00/0.38 M150:1.00/0.46
+   C_ukf_s0.1_5                 P_D 0.980 [0.965,0.990] matched 0.998 delay 1.06 (0.72-2.68) | M5:0.21/1.98 M15:0.57/1.86 M25:0.82/1.64 M50:0.98/1.06 M100:1.00/1.54 M150:1.00/1.92
+   D_ekf2_r0.02_s0.1_100        P_D 1.000 [0.994,1.000] matched 1.000 delay 0.08 (0.08-0.10) | M5:1.00/0.04 M15:1.00/0.06 M25:1.00/0.06 M50:1.00/0.08 M100:1.00/0.10 M150:1.00/0.12
+   D_ekf2_r0.02_s0_100          P_D 1.000 [0.994,1.000] matched 1.000 delay 0.12 (0.10-0.12) | M5:1.00/0.06 M15:1.00/0.08 M25:1.00/0.10 M50:1.00/0.12 M100:1.00/0.14 M150:1.00/0.16
+   D_ekf2_r0.5_s0.1_100         P_D 1.000 [0.994,1.000] matched 1.000 delay 0.08 (0.08-0.10) | M5:1.00/0.06 M15:1.00/0.06 M25:1.00/0.08 M50:1.00/0.08 M100:1.00/0.10 M150:1.00/0.12
+   D_ekf2_r0.5_s0_100           P_D 1.000 [0.994,1.000] matched 1.000 delay 0.14 (0.12-0.16) | M5:1.00/0.08 M15:1.00/0.10 M25:1.00/0.12 M50:1.00/0.14 M100:1.00/0.16 M150:1.00/0.18
+   D_lkf_r0.02_s0.1_100         P_D 1.000 [0.994,1.000] matched 1.000 delay 0.00 (0.00-0.00) | M5:1.00/0.00 M15:1.00/0.00 M25:1.00/0.00 M50:1.00/0.00 M100:1.00/0.00 M150:1.00/0.00
+   D_lkf_r0.02_s0_100           P_D 1.000 [0.994,1.000] matched 1.000 delay 0.12 (0.10-0.12) | M5:1.00/0.06 M15:1.00/0.08 M25:1.00/0.10 M50:1.00/0.12 M100:1.00/0.14 M150:1.00/0.14
+   D_lkf_r0.5_s0.1_100          P_D 1.000 [0.994,1.000] matched 1.000 delay 0.00 (0.00-0.04) | M5:1.00/0.00 M15:1.00/0.00 M25:1.00/0.00 M50:1.00/0.00 M100:1.00/0.00 M150:1.00/0.00
+   D_lkf_r0.5_s0_100            P_D 1.000 [0.994,1.000] matched 1.000 delay 0.14 (0.12-0.16) | M5:1.00/0.08 M15:1.00/0.10 M25:1.00/0.12 M50:1.00/0.14 M100:1.00/0.16 M150:1.00/0.18
+   D_lkf_star_r0.02_s0.1_100    P_D 1.000 [0.994,1.000] matched 1.000 delay 0.08 (0.08-0.10) | M5:1.00/0.04 M15:1.00/0.06 M25:1.00/0.06 M50:1.00/0.08 M100:1.00/0.10 M150:1.00/0.12
+   D_lkf_star_r0.5_s0.1_100     P_D 1.000 [0.994,1.000] matched 1.000 delay 0.08 (0.08-0.10) | M5:1.00/0.06 M15:1.00/0.06 M25:1.00/0.08 M50:1.00/0.08 M100:1.00/0.10 M150:1.00/0.12
+   E_ekf2_10                    P_D 1.000 [0.994,1.000] matched 1.000 delay 0.70 (0.54-0.86) | M5:0.96/0.92 M15:1.00/0.52 M25:1.00/0.56 M50:1.00/0.70 M100:1.00/0.94 M150:1.00/1.12
+   E_ekf2_100                   P_D 1.000 [0.994,1.000] matched 1.000 delay 0.22 (0.18-0.24) | M5:1.00/0.14 M15:1.00/0.16 M25:1.00/0.18 M50:1.00/0.22 M100:1.00/0.24 M150:1.00/0.26
+   E_ekf2_20                    P_D 1.000 [0.994,1.000] matched 1.000 delay 0.44 (0.38-0.52) | M5:1.00/0.32 M15:1.00/0.34 M25:1.00/0.38 M50:1.00/0.44 M100:1.00/0.56 M150:1.00/0.62
+   E_ekf2_5                     P_D 0.973 [0.957,0.985] matched 0.995 delay 1.32 (0.92-3.01) | M5:0.23/2.70 M15:0.55/2.11 M25:0.80/1.54 M50:0.97/1.32 M100:1.00/1.74 M150:1.00/2.12
+   E_lkf_10                     P_D 1.000 [0.994,1.000] matched 1.000 delay 0.70 (0.54-0.84) | M5:0.97/0.80 M15:1.00/0.51 M25:1.00/0.56 M50:1.00/0.70 M100:1.00/0.92 M150:1.00/1.10
+   E_lkf_100                    P_D 1.000 [0.994,1.000] matched 1.000 delay 0.22 (0.18-0.24) | M5:1.00/0.14 M15:1.00/0.16 M25:1.00/0.18 M50:1.00/0.22 M100:1.00/0.24 M150:1.00/0.26
+   E_lkf_20                     P_D 1.000 [0.994,1.000] matched 1.000 delay 0.44 (0.36-0.52) | M5:1.00/0.32 M15:1.00/0.34 M25:1.00/0.38 M50:1.00/0.44 M100:1.00/0.54 M150:1.00/0.62
+   E_lkf_5                      P_D 0.977 [0.961,0.987] matched 0.997 delay 1.30 (0.90-2.89) | M5:0.23/2.70 M15:0.59/1.96 M25:0.82/1.50 M50:0.98/1.30 M100:1.00/1.74 M150:1.00/2.10
+   G_ekf2_a0.08_10              P_D 1.000 [0.994,1.000] matched 1.000 delay 0.68 (0.52-0.84) | M5:0.35/1.55 M15:1.00/0.53 M25:1.00/0.50 M50:1.00/0.68 M100:1.00/0.96 M150:1.00/1.18
+   G_ekf2_a0.08_100             P_D 1.000 [0.994,1.000] matched 1.000 delay 0.12 (0.12-0.14) | M5:1.00/0.08 M15:1.00/0.10 M25:1.00/0.10 M50:1.00/0.12 M100:1.00/0.16 M150:1.00/0.16
+   G_ekf2_a0.08_5               P_D 0.680 [0.641,0.717] matched 0.998 delay 2.01 (0.98-4.11) | M5:0.01/3.45 M15:0.06/2.78 M25:0.17/2.18 M50:0.68/2.01 M100:0.97/1.92 M150:1.00/2.40
+   G_ekf2_a0.09_10              P_D 1.000 [0.994,1.000] matched 1.000 delay 0.63 (0.48-0.78) | M5:0.76/1.50 M15:1.00/0.38 M25:1.00/0.45 M50:1.00/0.63 M100:1.00/0.88 M150:1.00/1.08
+   G_ekf2_a0.09_100             P_D 1.000 [0.994,1.000] matched 1.000 delay 0.12 (0.10-0.14) | M5:1.00/0.08 M15:1.00/0.10 M25:1.00/0.10 M50:1.00/0.12 M100:1.00/0.14 M150:1.00/0.16
+   G_ekf2_a0.09_5               P_D 0.900 [0.873,0.923] matched 0.997 delay 1.48 (0.86-3.54) | M5:0.07/2.98 M15:0.23/2.34 M25:0.51/1.88 M50:0.90/1.48 M100:1.00/1.74 M150:1.00/2.12
+   G_ekf2_a0.11_10              P_D 1.000 [0.994,1.000] matched 1.000 delay 0.50 (0.36-0.68) | M5:1.00/0.34 M15:1.00/0.30 M25:1.00/0.36 M50:1.00/0.50 M100:1.00/0.72 M150:1.00/0.90
+   G_ekf2_a0.11_100             P_D 1.000 [0.994,1.000] matched 1.000 delay 0.10 (0.10-0.12) | M5:1.00/0.06 M15:1.00/0.08 M25:1.00/0.10 M50:1.00/0.10 M100:1.00/0.12 M150:1.00/0.14
+   G_ekf2_a0.11_5               P_D 0.993 [0.983,0.998] matched 1.000 delay 1.00 (0.69-2.20) | M5:0.51/1.90 M15:0.88/1.36 M25:0.95/1.05 M50:0.99/1.00 M100:1.00/1.45 M150:1.00/1.79
+   G_ekf2_a0.12_10              P_D 1.000 [0.994,1.000] matched 1.000 delay 0.46 (0.30-0.62) | M5:1.00/0.24 M15:1.00/0.26 M25:1.00/0.34 M50:1.00/0.46 M100:1.00/0.68 M150:1.00/0.82
+   G_ekf2_a0.12_100             P_D 1.000 [0.994,1.000] matched 1.000 delay 0.10 (0.08-0.12) | M5:1.00/0.06 M15:1.00/0.08 M25:1.00/0.08 M50:1.00/0.10 M100:1.00/0.12 M150:1.00/0.14
+   G_ekf2_a0.12_5               P_D 1.000 [0.994,1.000] matched 0.998 delay 0.94 (0.62-1.84) | M5:0.86/1.28 M15:0.97/0.80 M25:0.99/0.78 M50:1.00/0.94 M100:1.00/1.36 M150:1.00/1.72
+   H_ekf2_b0_10                 P_D 1.000 [0.994,1.000] matched 1.000 delay 0.56 (0.42-0.72) | M5:0.97/0.58 M15:1.00/0.32 M25:1.00/0.40 M50:1.00/0.56 M100:1.00/0.80 M150:1.00/0.98
+   H_ekf2_b0_5                  P_D 0.975 [0.959,0.986] matched 0.997 delay 1.06 (0.74-2.92) | M5:0.23/2.36 M15:0.57/1.58 M25:0.84/1.36 M50:0.97/1.06 M100:1.00/1.54 M150:1.00/1.92
+   H_ekf2_b1e-05_10             P_D 1.000 [0.994,1.000] matched 1.000 delay 0.00 (0.00-0.26) | M5:0.97/0.52 M15:1.00/0.28 M25:1.00/0.28 M50:1.00/0.00 M100:1.00/0.00 M150:1.00/0.00
+   H_ekf2_b1e-05_5              P_D 1.000 [0.994,1.000] matched 0.220 delay 0.00 (0.00-0.24) | M5:0.41/1.86 M15:0.95/0.70 M25:1.00/0.40 M50:1.00/0.00 M100:1.00/0.00 M150:1.00/0.00
+   H_ekf2_b3e-06_10             P_D 1.000 [0.994,1.000] matched 1.000 delay 0.56 (0.38-0.72) | M5:0.95/0.77 M15:1.00/0.32 M25:1.00/0.40 M50:1.00/0.56 M100:1.00/0.76 M150:1.00/0.84
+   H_ekf2_b3e-06_5              P_D 0.962 [0.943,0.976] matched 0.905 delay 1.10 (0.72-3.12) | M5:0.17/2.38 M15:0.52/1.74 M25:0.74/1.50 M50:0.96/1.10 M100:1.00/1.42 M150:1.00/1.64
+   I_ekf2_Sw0.8_5               P_D 0.943 [0.922,0.960] matched 1.000 delay 1.39 (0.84-3.55) | M5:0.06/2.87 M15:0.28/2.46 M25:0.54/2.03 M50:0.94/1.39 M100:1.00/1.63 M150:1.00/2.04
+   I_ekf2_Sw1.2_5               P_D 0.992 [0.981,0.997] matched 0.987 delay 1.02 (0.64-2.46) | M5:0.49/1.94 M15:0.85/1.48 M25:0.94/1.16 M50:0.99/1.02 M100:1.00/1.48 M150:1.00/1.86
+   I_ekf2_Sw1.5_5               P_D 0.995 [0.985,0.999] matched 0.938 delay 0.92 (0.46-1.90) | M5:0.84/1.45 M15:0.98/0.88 M25:0.99/0.77 M50:0.99/0.92 M100:1.00/1.34 M150:1.00/1.70
+   I_ekf2_T0.9_5                P_D 0.995 [0.985,0.999] matched 1.000 delay 1.00 (0.68-2.20) | M5:0.27/2.14 M15:0.73/1.73 M25:0.92/1.18 M50:0.99/1.00 M100:1.00/1.44 M150:1.00/1.80
+   I_ekf2_T1.1_5                P_D 0.930 [0.907,0.949] matched 1.000 delay 1.30 (0.82-3.78) | M5:0.17/2.76 M15:0.47/2.16 M25:0.65/1.78 M50:0.93/1.30 M100:1.00/1.68 M150:1.00/2.08
+   I_ekf2_T1.5_5                P_D 0.373 [0.335,0.413] matched 0.995 delay 2.54 (0.99-4.60) | M5:0.14/2.54 M15:0.21/2.30 M25:0.23/2.44 M50:0.37/2.54 M100:0.82/2.16 M150:0.95/2.68
+   I_ekf2_cd0.5_5               P_D 1.000 [0.994,1.000] matched 0.972 delay 0.71 (0.26-1.20) | M5:0.86/1.37 M15:1.00/0.44 M25:1.00/0.48 M50:1.00/0.71 M100:1.00/1.14 M150:1.00/1.46
+   I_ekf2_cd2_5                 P_D 0.425 [0.385,0.466] matched 1.000 delay 2.42 (1.22-4.44) | M5:0.01/4.12 M15:0.01/1.76 M25:0.01/3.56 M50:0.42/2.42 M100:0.95/1.96 M150:0.99/2.42
+   J_ekf1_10                    P_D 1.000 [0.994,1.000] matched 1.000 delay 0.66 (0.54-0.78) | M5:1.00/0.58 M15:1.00/0.50 M25:1.00/0.54 M50:1.00/0.66 M100:1.00/0.82 M150:1.00/0.98
+   J_ekf1_100                   P_D 1.000 [0.994,1.000] matched 1.000 delay 0.20 (0.18-0.22) | M5:1.00/0.14 M15:1.00/0.16 M25:1.00/0.18 M50:1.00/0.20 M100:1.00/0.22 M150:1.00/0.24
+   J_ekf1_2.5                   P_D 0.223 [0.191,0.259] matched 0.442 delay 3.03 (1.17-4.51) | M5:0.09/2.52 M15:0.11/2.91 M25:0.13/2.92 M50:0.22/3.03 M100:0.37/3.05 M150:0.46/3.23
+   J_ekf1_20                    P_D 1.000 [0.994,1.000] matched 1.000 delay 0.44 (0.38-0.48) | M5:1.00/0.32 M15:1.00/0.34 M25:1.00/0.38 M50:1.00/0.44 M100:1.00/0.50 M150:1.00/0.56
+   J_ekf1_5                     P_D 0.997 [0.988,1.000] matched 1.000 delay 1.18 (0.87-2.40) | M5:0.28/2.54 M15:0.73/1.80 M25:0.91/1.30 M50:1.00/1.18 M100:1.00/1.62 M150:1.00/1.96
+   J_ekf1_50                    P_D 1.000 [0.994,1.000] matched 1.000 delay 0.28 (0.24-0.30) | M5:1.00/0.20 M15:1.00/0.22 M25:1.00/0.24 M50:1.00/0.28 M100:1.00/0.32 M150:1.00/0.34
+   J_ekf1_7.5                   P_D 1.000 [0.994,1.000] matched 1.000 delay 0.82 (0.66-1.00) | M5:0.81/1.30 M15:1.00/0.64 M25:1.00/0.66 M50:1.00/0.82 M100:1.00/1.10 M150:1.00/1.32
+   J_ekf2_10                    P_D 1.000 [0.994,1.000] matched 1.000 delay 0.64 (0.54-0.76) | M5:1.00/0.58 M15:1.00/0.50 M25:1.00/0.54 M50:1.00/0.64 M100:1.00/0.80 M150:1.00/0.94
+   J_ekf2_100                   P_D 1.000 [0.994,1.000] matched 1.000 delay 0.20 (0.18-0.22) | M5:1.00/0.14 M15:1.00/0.16 M25:1.00/0.18 M50:1.00/0.20 M100:1.00/0.22 M150:1.00/0.24
+   J_ekf2_2.5                   P_D 0.248 [0.214,0.285] matched 0.522 delay 3.10 (1.19-4.54) | M5:0.09/2.51 M15:0.12/3.12 M25:0.14/2.95 M50:0.25/3.10 M100:0.44/2.95 M150:0.54/3.14
+   J_ekf2_20                    P_D 1.000 [0.994,1.000] matched 1.000 delay 0.42 (0.36-0.48) | M5:1.00/0.32 M15:1.00/0.34 M25:1.00/0.36 M50:1.00/0.42 M100:1.00/0.50 M150:1.00/0.54
+   J_ekf2_5                     P_D 0.998 [0.991,1.000] matched 1.000 delay 1.16 (0.84-2.34) | M5:0.29/2.54 M15:0.76/1.78 M25:0.94/1.27 M50:1.00/1.16 M100:1.00/1.56 M150:1.00/1.90
+   J_ekf2_50                    P_D 1.000 [0.994,1.000] matched 1.000 delay 0.28 (0.24-0.30) | M5:1.00/0.20 M15:1.00/0.22 M25:1.00/0.24 M50:1.00/0.28 M100:1.00/0.30 M150:1.00/0.34
+   J_ekf2_7.5                   P_D 1.000 [0.994,1.000] matched 1.000 delay 0.80 (0.66-0.98) | M5:0.84/1.22 M15:1.00/0.64 M25:1.00/0.66 M50:1.00/0.80 M100:1.00/1.06 M150:1.00/1.28
+   J_lkf_10                     P_D 1.000 [0.994,1.000] matched 1.000 delay 0.64 (0.52-0.76) | M5:1.00/0.58 M15:1.00/0.50 M25:1.00/0.54 M50:1.00/0.64 M100:1.00/0.80 M150:1.00/0.94
+   J_lkf_100                    P_D 1.000 [0.994,1.000] matched 1.000 delay 0.20 (0.18-0.22) | M5:1.00/0.14 M15:1.00/0.16 M25:1.00/0.18 M50:1.00/0.20 M100:1.00/0.22 M150:1.00/0.24
+   J_lkf_2.5                    P_D 0.248 [0.214,0.285] matched 0.525 delay 3.10 (1.19-4.49) | M5:0.09/2.51 M15:0.12/3.12 M25:0.14/2.96 M50:0.25/3.10 M100:0.44/2.96 M150:0.54/3.14
+   J_lkf_20                     P_D 1.000 [0.994,1.000] matched 1.000 delay 0.42 (0.36-0.48) | M5:1.00/0.32 M15:1.00/0.34 M25:1.00/0.36 M50:1.00/0.42 M100:1.00/0.50 M150:1.00/0.54
+   J_lkf_5                      P_D 0.998 [0.991,1.000] matched 1.000 delay 1.16 (0.84-2.34) | M5:0.29/2.51 M15:0.76/1.76 M25:0.93/1.26 M50:1.00/1.16 M100:1.00/1.56 M150:1.00/1.90
+   J_lkf_50                     P_D 1.000 [0.994,1.000] matched 1.000 delay 0.28 (0.24-0.30) | M5:1.00/0.20 M15:1.00/0.22 M25:1.00/0.24 M50:1.00/0.28 M100:1.00/0.30 M150:1.00/0.34
+   J_lkf_7.5                    P_D 1.000 [0.994,1.000] matched 1.000 delay 0.80 (0.66-0.98) | M5:0.84/1.18 M15:1.00/0.64 M25:1.00/0.66 M50:1.00/0.80 M100:1.00/1.06 M150:1.00/1.28
+LOCALIZATION (run-wise median error, bootstrap CI of its median)
+   A_ekf1_10                    localized 1.00 median 0.0 m [0.0,0.0] q90 12.2 m within cell 0.95 final 0.0 m
+   A_ekf1_100                   localized 1.00 median 0.0 m [0.0,0.0] q90 0.0 m within cell 0.97 final 0.0 m
+   A_ekf1_12.5                  localized 1.00 median 0.0 m [0.0,0.0] q90 12.2 m within cell 0.95 final 0.0 m
+   A_ekf1_15                    localized 1.00 median 0.0 m [0.0,0.0] q90 12.2 m within cell 0.95 final 0.0 m
+   A_ekf1_2.5                   localized 0.17 median 24.4 m [24.4,36.6] q90 278.0 m within cell 0.54 final 24.4 m
+   A_ekf1_20                    localized 1.00 median 0.0 m [0.0,0.0] q90 0.0 m within cell 0.95 final 0.0 m
+   A_ekf1_200                   localized 1.00 median 0.0 m [0.0,0.0] q90 0.0 m within cell 0.97 final 0.0 m
+   A_ekf1_5                     localized 0.98 median 12.2 m [12.2,12.2] q90 24.4 m within cell 0.88 final 0.0 m
+   A_ekf1_50                    localized 1.00 median 0.0 m [0.0,0.0] q90 0.0 m within cell 0.97 final 0.0 m
+   A_ekf1_7.5                   localized 1.00 median 0.0 m [0.0,0.0] q90 12.2 m within cell 0.93 final 0.0 m
+   A_ekf2_10                    localized 1.00 median 0.0 m [0.0,0.0] q90 12.2 m within cell 0.95 final 0.0 m
+   A_ekf2_100                   localized 1.00 median 0.0 m [0.0,0.0] q90 0.0 m within cell 0.97 final 0.0 m
+   A_ekf2_12.5                  localized 1.00 median 0.0 m [0.0,0.0] q90 12.2 m within cell 0.95 final 0.0 m
+   A_ekf2_15                    localized 1.00 median 0.0 m [0.0,0.0] q90 12.2 m within cell 0.95 final 0.0 m
+   A_ekf2_2.5                   localized 0.17 median 24.4 m [24.4,36.6] q90 279.3 m within cell 0.55 final 24.4 m
+   A_ekf2_20                    localized 1.00 median 0.0 m [0.0,0.0] q90 0.0 m within cell 0.95 final 0.0 m
+   A_ekf2_200                   localized 1.00 median 0.0 m [0.0,0.0] q90 0.0 m within cell 0.97 final 0.0 m
+   A_ekf2_5                     localized 0.98 median 12.2 m [12.2,12.2] q90 24.4 m within cell 0.88 final 0.0 m
+   A_ekf2_50                    localized 1.00 median 0.0 m [0.0,0.0] q90 0.0 m within cell 0.96 final 0.0 m
+   A_ekf2_7.5                   localized 1.00 median 0.0 m [0.0,0.0] q90 12.2 m within cell 0.93 final 0.0 m
+   A_lkf_10                     localized 1.00 median 0.0 m [0.0,0.0] q90 12.2 m within cell 0.95 final 0.0 m
+   A_lkf_100                    localized 1.00 median 0.0 m [0.0,0.0] q90 0.0 m within cell 0.97 final 0.0 m
+   A_lkf_12.5                   localized 1.00 median 0.0 m [0.0,0.0] q90 12.2 m within cell 0.95 final 0.0 m
+   A_lkf_15                     localized 1.00 median 0.0 m [0.0,0.0] q90 0.0 m within cell 0.95 final 0.0 m
+   A_lkf_2.5                    localized 0.18 median 24.4 m [21.3,36.6] q90 291.5 m within cell 0.56 final 24.4 m
+   A_lkf_20                     localized 1.00 median 0.0 m [0.0,0.0] q90 0.0 m within cell 0.95 final 0.0 m
+   A_lkf_200                    localized 1.00 median 0.0 m [0.0,0.0] q90 0.0 m within cell 0.97 final 0.0 m
+   A_lkf_5                      localized 0.98 median 12.2 m [12.2,12.2] q90 24.4 m within cell 0.88 final 0.0 m
+   A_lkf_50                     localized 1.00 median 0.0 m [0.0,0.0] q90 0.0 m within cell 0.97 final 0.0 m
+   A_lkf_7.5                    localized 1.00 median 0.0 m [0.0,0.0] q90 12.2 m within cell 0.93 final 0.0 m
+   A_lkf_star_5                 localized 0.98 median 12.2 m [12.2,12.2] q90 24.4 m within cell 0.88 final 0.0 m
+   B_ekf2_mid_100               localized 1.00 median 0.0 m [0.0,0.0] q90 0.0 m within cell 0.93 final 0.0 m
+   B_ekf2_mid_50                localized 1.00 median 0.0 m [0.0,0.0] q90 0.0 m within cell 0.92 final 0.0 m
+   B_ekf2_quarter_100           localized 1.00 median 6.1 m [6.1,6.1] q90 6.1 m within cell 0.91 final 6.1 m
+   B_ekf2_quarter_50            localized 1.00 median 6.1 m [6.1,6.1] q90 6.1 m within cell 0.91 final 6.1 m
+   B_ekf2_spread3_100           localized 1.00 median 24.4 m [24.4,24.4] q90 24.4 m within cell 0.83 final 12.2 m
+   B_ekf2_spread3_50            localized 1.00 median 24.4 m [24.4,24.4] q90 24.4 m within cell 0.79 final 12.2 m
+   B_ekf2_spread5_100           localized 1.00 median 12.2 m [12.2,12.2] q90 12.2 m within cell 0.72 final 12.2 m
+   B_ekf2_spread5_50            localized 1.00 median 12.2 m [12.2,12.2] q90 12.2 m within cell 0.74 final 12.2 m
+   B_lkf_mid_100                localized 1.00 median 12.2 m [12.2,12.2] q90 12.2 m within cell 0.93 final 12.2 m
+   B_lkf_mid_50                 localized 1.00 median 12.2 m [12.2,12.2] q90 12.2 m within cell 0.92 final 12.2 m
+   B_lkf_quarter_100            localized 1.00 median 6.1 m [6.1,6.1] q90 6.1 m within cell 0.91 final 6.1 m
+   B_lkf_quarter_50             localized 1.00 median 6.1 m [6.1,6.1] q90 6.1 m within cell 0.91 final 6.1 m
+   B_lkf_spread3_100            localized 1.00 median 12.2 m [12.2,12.2] q90 24.4 m within cell 0.98 final 0.0 m
+   B_lkf_spread3_50             localized 1.00 median 12.2 m [12.2,24.4] q90 24.4 m within cell 0.93 final 12.2 m
+   B_lkf_spread5_100            localized 1.00 median 12.2 m [12.2,12.2] q90 12.2 m within cell 0.78 final 12.2 m
+   B_lkf_spread5_50             localized 1.00 median 12.2 m [12.2,12.2] q90 12.2 m within cell 0.78 final 12.2 m
+   C_ekf1_s0.05_10              localized 1.00 median 0.0 m [0.0,0.0] q90 12.2 m within cell 0.95 final 0.0 m
+   C_ekf1_s0.05_100             localized 1.00 median 0.0 m [0.0,0.0] q90 0.0 m within cell 0.97 final 0.0 m
+   C_ekf1_s0.05_20              localized 1.00 median 0.0 m [0.0,0.0] q90 0.0 m within cell 0.96 final 0.0 m
+   C_ekf1_s0.05_5               localized 0.98 median 12.2 m [12.2,12.2] q90 24.4 m within cell 0.86 final 0.0 m
+   C_ekf1_s0.1_10               localized 1.00 median 0.0 m [0.0,0.0] q90 12.2 m within cell 0.95 final 0.0 m
+   C_ekf1_s0.1_100              localized 1.00 median 0.0 m [0.0,0.0] q90 0.0 m within cell 0.97 final 0.0 m
+   C_ekf1_s0.1_20               localized 1.00 median 0.0 m [0.0,0.0] q90 0.0 m within cell 0.95 final 0.0 m
+   C_ekf1_s0.1_5                localized 0.98 median 12.2 m [12.2,12.2] q90 24.4 m within cell 0.86 final 0.0 m
+   C_ekf2_s-0.025_5             localized 0.98 median 12.2 m [12.2,12.2] q90 36.6 m within cell 0.81 final 0.0 m
+   C_ekf2_s-0.05_5              localized 0.98 median 12.2 m [12.2,12.2] q90 24.4 m within cell 0.89 final 0.0 m
+   C_ekf2_s0.01_5               localized 0.97 median 12.2 m [12.2,12.2] q90 24.4 m within cell 0.88 final 0.0 m
+   C_ekf2_s0.02_5               localized 0.98 median 12.2 m [12.2,12.2] q90 24.4 m within cell 0.87 final 0.0 m
+   C_ekf2_s0.05_10              localized 1.00 median 0.0 m [0.0,0.0] q90 12.2 m within cell 0.95 final 0.0 m
+   C_ekf2_s0.05_100             localized 1.00 median 0.0 m [0.0,0.0] q90 0.0 m within cell 0.97 final 0.0 m
+   C_ekf2_s0.05_20              localized 1.00 median 0.0 m [0.0,0.0] q90 0.0 m within cell 0.96 final 0.0 m
+   C_ekf2_s0.05_5               localized 0.98 median 12.2 m [12.2,12.2] q90 24.4 m within cell 0.86 final 0.0 m
+   C_ekf2_s0.1_10               localized 1.00 median 0.0 m [0.0,0.0] q90 12.2 m within cell 0.95 final 0.0 m
+   C_ekf2_s0.1_100              localized 1.00 median 0.0 m [0.0,0.0] q90 0.0 m within cell 0.97 final 0.0 m
+   C_ekf2_s0.1_20               localized 1.00 median 0.0 m [0.0,0.0] q90 0.0 m within cell 0.95 final 0.0 m
+   C_ekf2_s0.1_5                localized 0.98 median 12.2 m [12.2,12.2] q90 24.4 m within cell 0.86 final 0.0 m
+   C_lkf_s0.01_5                localized 1.00 median 12.2 m [12.2,12.2] q90 24.4 m within cell 0.87 final 0.0 m
+   C_lkf_s0.02_5                localized 1.00 median 12.2 m [12.2,12.2] q90 24.4 m within cell 0.84 final 0.0 m
+   C_lkf_s0.05_10               localized 1.00 median 0.0 m [0.0,0.0] q90 12.2 m within cell 0.93 final 0.0 m
+   C_lkf_s0.05_100              localized 1.00 median 0.0 m [0.0,0.0] q90 0.0 m within cell 0.99 final 0.0 m
+   C_lkf_s0.05_20               localized 1.00 median 0.0 m [0.0,0.0] q90 0.0 m within cell 0.97 final 0.0 m
+   C_lkf_s0.05_5                localized 1.00 median 12.2 m [12.2,12.2] q90 24.4 m within cell 0.78 final 12.2 m
+   C_lkf_s0.1_10                localized 1.00 median 0.0 m [0.0,0.0] q90 12.2 m within cell 0.92 final 12.2 m
+   C_lkf_s0.1_100               localized 1.00 median 0.0 m [0.0,0.0] q90 0.0 m within cell 0.98 final 0.0 m
+   C_lkf_s0.1_20                localized 1.00 median 0.0 m [0.0,0.0] q90 0.0 m within cell 0.96 final 12.2 m
+   C_lkf_s0.1_5                 localized 1.00 median 12.2 m [12.2,12.2] q90 24.4 m within cell 0.75 final 12.2 m
+   C_lkf_star_s-0.025_5         localized 0.98 median 12.2 m [12.2,12.2] q90 36.6 m within cell 0.80 final 0.0 m
+   C_lkf_star_s-0.05_5          localized 0.95 median 12.2 m [12.2,12.2] q90 24.4 m within cell 0.87 final 12.2 m
+   C_lkf_star_s0.01_5           localized 0.97 median 12.2 m [12.2,12.2] q90 24.4 m within cell 0.89 final 0.0 m
+   C_lkf_star_s0.02_5           localized 0.99 median 12.2 m [12.2,12.2] q90 24.4 m within cell 0.87 final 0.0 m
+   C_lkf_star_s0.05_10          localized 1.00 median 0.0 m [0.0,0.0] q90 12.2 m within cell 0.95 final 0.0 m
+   C_lkf_star_s0.05_100         localized 1.00 median 0.0 m [0.0,0.0] q90 0.0 m within cell 0.97 final 0.0 m
+   C_lkf_star_s0.05_20          localized 1.00 median 0.0 m [0.0,0.0] q90 0.0 m within cell 0.96 final 0.0 m
+   C_lkf_star_s0.05_5           localized 0.98 median 12.2 m [12.2,12.2] q90 24.4 m within cell 0.87 final 0.0 m
+   C_lkf_star_s0.1_10           localized 1.00 median 0.0 m [0.0,0.0] q90 12.2 m within cell 0.95 final 0.0 m
+   C_lkf_star_s0.1_100          localized 1.00 median 0.0 m [0.0,0.0] q90 0.0 m within cell 0.97 final 0.0 m
+   C_lkf_star_s0.1_20           localized 1.00 median 0.0 m [0.0,0.0] q90 0.0 m within cell 0.95 final 0.0 m
+   C_lkf_star_s0.1_5            localized 0.98 median 12.2 m [12.2,12.2] q90 24.4 m within cell 0.87 final 0.0 m
+   D_ekf2_r0.02_s0.1_100        localized 1.00 median 0.0 m [0.0,0.0] q90 0.0 m within cell 0.97 final 0.0 m
+   D_ekf2_r0.02_s0_100          localized 1.00 median 0.0 m [0.0,0.0] q90 0.0 m within cell 0.97 final 0.0 m
+   D_ekf2_r0.5_s0.1_100         localized 1.00 median 0.0 m [0.0,0.0] q90 0.0 m within cell 0.97 final 0.0 m
+   D_ekf2_r0.5_s0_100           localized 1.00 median 0.0 m [0.0,0.0] q90 12.2 m within cell 0.95 final 0.0 m
+   D_lkf_r0.02_s0.1_100         localized 1.00 median 0.0 m [0.0,0.0] q90 0.0 m within cell 0.98 final 0.0 m
+   D_lkf_r0.02_s0_100           localized 1.00 median 0.0 m [0.0,0.0] q90 0.0 m within cell 0.97 final 0.0 m
+   D_lkf_r0.5_s0.1_100          localized 1.00 median 24.4 m [24.4,24.4] q90 24.4 m within cell 0.97 final 24.4 m
+   D_lkf_r0.5_s0_100            localized 1.00 median 12.2 m [12.2,12.2] q90 24.4 m within cell 0.95 final 12.2 m
+   D_lkf_star_r0.02_s0.1_100    localized 1.00 median 0.0 m [0.0,0.0] q90 0.0 m within cell 0.97 final 0.0 m
+   D_lkf_star_r0.5_s0.1_100     localized 1.00 median 0.0 m [0.0,0.0] q90 0.0 m within cell 0.97 final 0.0 m
+   E_ekf2_10                    localized 1.00 median 0.0 m [0.0,0.0] q90 12.2 m within cell 0.93 final 0.0 m
+   E_ekf2_100                   localized 1.00 median 0.0 m [0.0,0.0] q90 0.0 m within cell 0.97 final 0.0 m
+   E_ekf2_20                    localized 1.00 median 0.0 m [0.0,0.0] q90 6.7 m within cell 0.95 final 0.0 m
+   E_ekf2_5                     localized 0.97 median 12.2 m [12.2,12.2] q90 36.6 m within cell 0.81 final 12.2 m
+   E_lkf_10                     localized 1.00 median 0.0 m [0.0,0.0] q90 12.2 m within cell 0.93 final 0.0 m
+   E_lkf_100                    localized 1.00 median 0.0 m [0.0,0.0] q90 0.0 m within cell 0.97 final 0.0 m
+   E_lkf_20                     localized 1.00 median 0.0 m [0.0,0.0] q90 0.0 m within cell 0.95 final 0.0 m
+   E_lkf_5                      localized 0.98 median 12.2 m [12.2,12.2] q90 36.6 m within cell 0.81 final 12.2 m
+   G_ekf2_a0.08_10              localized 1.00 median 0.0 m [0.0,0.0] q90 12.2 m within cell 0.94 final 0.0 m
+   G_ekf2_a0.08_100             localized 1.00 median 0.0 m [0.0,0.0] q90 0.0 m within cell 0.96 final 0.0 m
+   G_ekf2_a0.08_5               localized 0.68 median 12.2 m [12.2,12.2] q90 36.6 m within cell 0.87 final 12.2 m
+   G_ekf2_a0.09_10              localized 1.00 median 0.0 m [0.0,0.0] q90 12.2 m within cell 0.95 final 0.0 m
+   G_ekf2_a0.09_100             localized 1.00 median 0.0 m [0.0,0.0] q90 0.0 m within cell 0.96 final 0.0 m
+   G_ekf2_a0.09_5               localized 0.90 median 12.2 m [12.2,12.2] q90 24.4 m within cell 0.87 final 0.0 m
+   G_ekf2_a0.11_10              localized 1.00 median 0.0 m [0.0,0.0] q90 12.2 m within cell 0.96 final 0.0 m
+   G_ekf2_a0.11_100             localized 1.00 median 0.0 m [0.0,0.0] q90 0.0 m within cell 0.98 final 12.2 m
+   G_ekf2_a0.11_5               localized 0.99 median 12.2 m [12.2,12.2] q90 24.4 m within cell 0.87 final 0.0 m
+   G_ekf2_a0.12_10              localized 1.00 median 0.0 m [0.0,0.0] q90 12.2 m within cell 0.96 final 0.0 m
+   G_ekf2_a0.12_100             localized 1.00 median 0.0 m [0.0,0.0] q90 12.2 m within cell 0.94 final 36.6 m
+   G_ekf2_a0.12_5               localized 1.00 median 12.2 m [12.2,12.2] q90 24.4 m within cell 0.87 final 0.0 m
+   I_ekf2_Sw0.8_5               localized 0.94 median 12.2 m [12.2,12.2] q90 24.4 m within cell 0.90 final 0.0 m
+   I_ekf2_Sw1.2_5               localized 0.99 median 12.2 m [12.2,12.2] q90 24.4 m within cell 0.82 final 12.2 m
+   I_ekf2_Sw1.5_5               localized 0.99 median 12.2 m [12.2,12.2] q90 36.6 m within cell 0.77 final 12.2 m
+   I_ekf2_T0.9_5                localized 0.99 median 12.2 m [12.2,12.2] q90 24.4 m within cell 0.89 final 0.0 m
+   I_ekf2_T1.1_5                localized 0.93 median 12.2 m [12.2,12.2] q90 24.4 m within cell 0.87 final 12.2 m
+   I_ekf2_T1.5_5                localized 0.37 median 12.2 m [12.2,12.2] q90 36.6 m within cell 0.86 final 12.2 m
+   I_ekf2_cd0.5_5               localized 1.00 median 12.2 m [12.2,12.2] q90 24.4 m within cell 0.78 final 12.2 m
+   I_ekf2_cd2_5                 localized 0.42 median 12.2 m [12.2,12.2] q90 28.0 m within cell 0.88 final 0.0 m
+   J_ekf1_10                    localized 1.00 median 0.0 m [0.0,0.0] q90 12.2 m within cell 0.95 final 0.0 m
+   J_ekf1_100                   localized 1.00 median 0.0 m [0.0,0.0] q90 24.4 m within cell 0.91 final 0.0 m
+   J_ekf1_2.5                   localized 0.22 median 24.4 m [24.4,36.6] q90 231.7 m within cell 0.58 final 24.4 m
+   J_ekf1_20                    localized 1.00 median 0.0 m [0.0,0.0] q90 0.0 m within cell 0.97 final 0.0 m
+   J_ekf1_5                     localized 1.00 median 12.2 m [12.2,12.2] q90 24.4 m within cell 0.90 final 12.2 m
+   J_ekf1_50                    localized 1.00 median 0.0 m [0.0,0.0] q90 24.4 m within cell 0.96 final 0.0 m
+   J_ekf1_7.5                   localized 1.00 median 12.2 m [12.2,12.2] q90 12.2 m within cell 0.94 final 0.0 m
+   J_ekf2_10                    localized 1.00 median 12.2 m [12.2,12.2] q90 12.2 m within cell 0.95 final 0.0 m
+   J_ekf2_100                   localized 1.00 median 0.0 m [0.0,0.0] q90 24.4 m within cell 0.90 final 0.0 m
+   J_ekf2_2.5                   localized 0.25 median 24.4 m [24.4,24.4] q90 159.8 m within cell 0.62 final 24.4 m
+   J_ekf2_20                    localized 1.00 median 0.0 m [0.0,0.0] q90 0.0 m within cell 0.97 final 0.0 m
+   J_ekf2_5                     localized 1.00 median 12.2 m [12.2,12.2] q90 24.4 m within cell 0.88 final 12.2 m
+   J_ekf2_50                    localized 1.00 median 0.0 m [0.0,0.0] q90 24.4 m within cell 0.95 final 0.0 m
+   J_ekf2_7.5                   localized 1.00 median 12.2 m [12.2,12.2] q90 12.2 m within cell 0.93 final 12.2 m
+   J_lkf_10                     localized 1.00 median 12.2 m [12.2,12.2] q90 12.2 m within cell 0.94 final 0.0 m
+   J_lkf_100                    localized 1.00 median 0.0 m [0.0,0.0] q90 0.0 m within cell 0.97 final 0.0 m
+   J_lkf_2.5                    localized 0.25 median 24.4 m [24.4,24.4] q90 126.8 m within cell 0.62 final 24.4 m
+   J_lkf_20                     localized 1.00 median 0.0 m [0.0,0.0] q90 0.0 m within cell 0.96 final 0.0 m
+   J_lkf_5                      localized 1.00 median 12.2 m [12.2,12.2] q90 24.4 m within cell 0.88 final 12.2 m
+   J_lkf_50                     localized 1.00 median 0.0 m [0.0,0.0] q90 0.0 m within cell 0.97 final 0.0 m
+   J_lkf_7.5                    localized 1.00 median 12.2 m [12.2,12.2] q90 12.2 m within cell 0.93 final 12.2 m
+SURROGATE AGAINST THE RUNNING FILTER (numbers quoted with mc_track.csv)
+   10 N/m: se_over_peak=0.02629 max_dev_over_peak=0.0771 max_dev_in_se=2.933 peak_excess=-0.02686 T_end_mc=82.98 T_end_pred=84.91 T_pre_mean=10.05 T_min_rel_first_s=-0.03757 T_within_1pct_from_s=nan
+   100 N/m: se_over_peak=0.002629 max_dev_over_peak=0.07224 max_dev_in_se=27.48 peak_excess=0.03504 T_end_mc=7475 T_end_pred=7501 T_pre_mean=9.952 T_min_rel_first_s=-0.04414 T_within_1pct_from_s=1.22
+COMMON EXACT THRESHOLD 29.62 (P_D, McNemar exact p, proposed vs other)
+   amp      0: ekf2 0.049 ekf1 0.052 lkf 0.053 ukf 0.049 | p_ekf1=0.25 (b=0,c=3) p_lkf=0.344 (b=3,c=7) p_ukf=1 (b=0,c=0) | at 33.80: p_ekf1=nan (b=None,c=None) p_lkf=nan (b=None,c=None) p_ukf=nan (b=None,c=None)
+   amp    2.5: ekf2 0.387 ekf1 0.388 lkf 0.418 ukf 0.387 | p_ekf1=1 (b=0,c=1) p_lkf=2.1e-05 (b=1,c=20) p_ukf=1 (b=0,c=0) | at 33.80: p_ekf1=1 (b=0,c=1) p_lkf=0.0312 (b=0,c=6) p_ukf=1 (b=0,c=0)
+   amp      5: ekf2 0.998 ekf1 0.998 lkf 1.000 ukf 0.998 | p_ekf1=1 (b=0,c=0) p_lkf=1 (b=0,c=1) p_ukf=1 (b=0,c=0) | at 33.80: p_ekf1=1 (b=0,c=0) p_lkf=0.5 (b=0,c=2) p_ukf=1 (b=0,c=0)
+   amp    7.5: ekf2 1.000 ekf1 1.000 lkf 1.000 ukf 1.000 | p_ekf1=1 (b=0,c=0) p_lkf=1 (b=0,c=0) p_ukf=1 (b=0,c=0) | at 33.80: p_ekf1=1 (b=0,c=0) p_lkf=1 (b=0,c=0) p_ukf=1 (b=0,c=0)
+   amp     10: ekf2 1.000 ekf1 1.000 lkf 1.000 ukf 1.000 | p_ekf1=1 (b=0,c=0) p_lkf=1 (b=0,c=0) p_ukf=1 (b=0,c=0) | at 33.80: p_ekf1=1 (b=0,c=0) p_lkf=1 (b=0,c=0) p_ukf=1 (b=0,c=0)
+   amp   12.5: ekf2 1.000 ekf1 1.000 lkf 1.000 ukf 1.000 | p_ekf1=1 (b=0,c=0) p_lkf=1 (b=0,c=0) p_ukf=1 (b=0,c=0) | at 33.80: p_ekf1=1 (b=0,c=0) p_lkf=1 (b=0,c=0) p_ukf=1 (b=0,c=0)
+   amp     15: ekf2 1.000 ekf1 1.000 lkf 1.000 ukf 1.000 | p_ekf1=1 (b=0,c=0) p_lkf=1 (b=0,c=0) p_ukf=1 (b=0,c=0) | at 33.80: p_ekf1=1 (b=0,c=0) p_lkf=1 (b=0,c=0) p_ukf=1 (b=0,c=0)
+   amp     20: ekf2 1.000 ekf1 1.000 lkf 1.000 ukf 1.000 | p_ekf1=1 (b=0,c=0) p_lkf=1 (b=0,c=0) p_ukf=1 (b=0,c=0) | at 33.80: p_ekf1=1 (b=0,c=0) p_lkf=1 (b=0,c=0) p_ukf=1 (b=0,c=0)
+   amp     50: ekf2 1.000 ekf1 1.000 lkf 1.000 ukf 1.000 | p_ekf1=1 (b=0,c=0) p_lkf=1 (b=0,c=0) p_ukf=1 (b=0,c=0) | at 33.80: p_ekf1=1 (b=0,c=0) p_lkf=1 (b=0,c=0) p_ukf=1 (b=0,c=0)
+   amp    100: ekf2 1.000 ekf1 1.000 lkf 1.000 ukf 1.000 | p_ekf1=1 (b=0,c=0) p_lkf=1 (b=0,c=0) p_ukf=1 (b=0,c=0) | at 33.80: p_ekf1=1 (b=0,c=0) p_lkf=1 (b=0,c=0) p_ukf=1 (b=0,c=0)
+   amp    200: ekf2 1.000 ekf1 1.000 lkf 1.000 ukf 1.000 | p_ekf1=1 (b=0,c=0) p_lkf=1 (b=0,c=0) p_ukf=1 (b=0,c=0) | at 33.80: p_ekf1=1 (b=0,c=0) p_lkf=1 (b=0,c=0) p_ukf=1 (b=0,c=0)
+POOLED EVENT-FREE CROSSING RATE (nominally calibrated cases)
+   all                  cases  74 runs  74000 rate 0.0124 [0.0111,0.0137]
+   method=ekf1          cases  23 runs  23000 rate 0.0127 [0.0113,0.0143]
+   method=ekf2          cases  30 runs  30000 rate 0.0124 [0.0112,0.0138]
+   method=lkf           cases   5 runs   5000 rate 0.0116 [0.0088,0.0150]
+   method=lkf_star      cases   9 runs   9000 rate 0.0128 [0.0106,0.0153]
+   method=ukf           cases   7 runs   7000 rate 0.0111 [0.0088,0.0139]
+   included: A_ekf1_null A_ekf2_null A_lkf_null A_ukf_null C_ekf1_s-0.025_null C_ekf1_s-0.05_null C_ekf1_s0.01_null C_ekf1_s0.02_null C_ekf1_s0.05_null C_ekf1_s0.1_null C_ekf2_s-0.025_null C_ekf2_s-0.05_null C_ekf2_s0.01_null C_ekf2_s0.02_null C_ekf2_s0.05_null C_ekf2_s0.1_null C_lkf_star_s-0.025_null C_lkf_star_s-0.05_null C_lkf_star_s0.01_null C_lkf_star_s0.02_null C_lkf_star_s0.05_null C_lkf_star_s0.1_null C_ukf_s-0.025_null C_ukf_s-0.05_null C_ukf_s0.01_null C_ukf_s0.02_null C_ukf_s0.05_null C_ukf_s0.1_null D_ekf2_r0.02_s0.1_null D_ekf2_r0.02_s0_null D_ekf2_r0.5_s0.1_null D_ekf2_r0.5_s0_null D_lkf_r0.02_s0_null D_lkf_r0.5_s0_null D_lkf_star_r0.02_s0.1_null D_lkf_star_r0.5_s0.1_null E_ekf2_null E_lkf_null F_ekf1_R1e-05_q1 F_ekf1_R1e-05_q10 F_ekf1_R1e-05_q3 F_ekf1_R1e-05_q30 F_ekf1_R1e-08_q1 F_ekf1_R1e-08_q10 F_ekf1_R1e-08_q3 F_ekf1_R1e-08_q30 F_ekf1_R1e-10_q1 F_ekf1_R1e-10_q10 F_ekf1_R1e-10_q3 F_ekf1_R1e-10_q30 F_ekf1_R1e-12_q1 F_ekf1_R1e-12_q10 F_ekf1_R1e-12_q3 F_ekf2_R1e-05_q1 F_ekf2_R1e-05_q10 F_ekf2_R1e-05_q3 F_ekf2_R1e-05_q30 F_ekf2_R1e-08_q1 F_ekf2_R1e-08_q10 F_ekf2_R1e-08_q3 F_ekf2_R1e-08_q30 F_ekf2_R1e-10_q1 F_ekf2_R1e-10_q10 F_ekf2_R1e-10_q3 F_ekf2_R1e-10_q30 F_ekf2_R1e-12_q1 F_ekf2_R1e-12_q10 F_ekf2_R1e-12_q3 H_ekf2_b0_null J_ekf1_null J_ekf2_null J_ekf2_s0.05_null J_lkf_null J_lkf_star_s0.05_null
+CSV written: mc_null.csv, mc_detection.csv, mc_pd_curve.csv, mc_localization.csv, mc_roc.csv, mc_track.csv, mc_fa_preload.csv, mc_fa_preload_neg.csv, mc_pd_preload.csv, mc_projected.csv, mc_mismatch.csv, mc_tangential.csv, mc_pd_common.csv, mc_pd_thresholds.csv, mc_loc_distribution.csv, mc_loc_offdict.csv, mc_window_sweep.csv, mc_pooled_null.csv
+Other Monte Carlo CSVs, written by long_event_study.py (log data/mc/long_event.log): long_event_mc.csv

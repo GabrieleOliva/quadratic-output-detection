@@ -1,0 +1,7 @@
+load,direction,cancelling_slope,first_channel,min_gain
+sinusoidal preload,1.0,inf,-1,nan
+sinusoidal preload,-1.0,0.027826685057025128,5,nan
+steady point load 100 N/m,1.0,0.03450537911841706,4,-0.06450376368399335
+steady point load 100 N/m,-1.0,0.03450537911841706,5,-2.344594025104933
+steady point load 200 N/m,1.0,0.06901075823683411,4,-1.1290075273679867
+steady point load 200 N/m,-1.0,0.06901075823683411,5,-5.689188050209866

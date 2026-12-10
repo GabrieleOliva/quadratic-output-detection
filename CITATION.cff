@@ -1,0 +1,77 @@
+cff-version: 1.2.0
+message: >-
+  If you use this software or its data, you must cite the article given in
+  "preferred-citation" (submitted to the European Journal of Control, under
+  review). Please also cite the archived release of the software; its Zenodo
+  DOI will be added after the first release.
+title: "quadratic-output-detection"
+abstract: >-
+  Simulation code and data for innovation-based detection and localization of
+  persistent disturbances in linear systems with quadratic outputs, on an
+  idealized tensioned-cable benchmark with FBG-like strain channels: extended
+  Kalman filter with second-order measurement prediction, windowed chi-square
+  test, dictionary-based localization, a Monte Carlo campaign comparing four
+  monitors, deterministic studies and numerical checks of the theory.
+type: software
+version: 1.0.0
+# TODO: add the release date when the release is made, in the form
+# date-released: YYYY-MM-DD
+# TODO: add the Zenodo DOI of the release once it exists, in the form
+# doi: 10.5281/zenodo.NNNNNNN
+license: MIT
+repository-code: "https://github.com/GabrieleOliva/quadratic-output-detection"
+keywords:
+  - fault detection
+  - innovation testing
+  - extended Kalman filter
+  - quadratic measurement
+  - submarine cable monitoring
+  - Monte Carlo
+authors:
+  - family-names: Oliva
+    given-names: Gabriele
+    affiliation: "Università Campus Bio-Medico di Roma"
+  - family-names: Fioravanti
+    given-names: Camilla
+    affiliation: "Università Campus Bio-Medico di Roma"
+  - family-names: Menci
+    given-names: Marta
+    affiliation: "Università Campus Bio-Medico di Roma"
+  - family-names: Mazzá
+    given-names: Bianca
+    affiliation: "Università Campus Bio-Medico di Roma"
+  - family-names: Vasta
+    given-names: Marcello
+    affiliation: "Università degli Studi \"G. d'Annunzio\" Chieti-Pescara; Università Campus Bio-Medico di Roma"
+  - family-names: Setola
+    given-names: Roberto
+    affiliation: "Università Campus Bio-Medico di Roma"
+preferred-citation:
+  type: article
+  title: "Innovation-based detection and localization of persistent disturbances in linear systems with quadratic outputs, motivated by submarine-cable monitoring"
+  journal: "European Journal of Control"
+  year: 2026
+  status: submitted
+  notes: "Submitted, under review"
+  # TODO: after acceptance set status to in-press (or remove it) and add
+  # volume, start, end (or an article number) and the article doi, e.g.
+  # doi: 10.1016/j.ejcon.2026.NNNNNN
+  authors:
+    - family-names: Oliva
+      given-names: Gabriele
+      affiliation: "Università Campus Bio-Medico di Roma"
+    - family-names: Fioravanti
+      given-names: Camilla
+      affiliation: "Università Campus Bio-Medico di Roma"
+    - family-names: Menci
+      given-names: Marta
+      affiliation: "Università Campus Bio-Medico di Roma"
+    - family-names: Mazzá
+      given-names: Bianca
+      affiliation: "Università Campus Bio-Medico di Roma"
+    - family-names: Vasta
+      given-names: Marcello
+      affiliation: "Università degli Studi \"G. d'Annunzio\" Chieti-Pescara; Università Campus Bio-Medico di Roma"
+    - family-names: Setola
+      given-names: Roberto
+      affiliation: "Università Campus Bio-Medico di Roma"

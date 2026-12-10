@@ -1,0 +1,15 @@
+# Tested environment (last full run of the scripts): Python 3.11.5,
+# numpy 2.4.1, scipy 1.17.0.  Python 3.10 or later should work.  With other
+# library versions the scripts run, but some CSV values may differ in the
+# last digits, so `python reproduce.py --check` can report changed files.
+# numpy >= 2.0 is required (numpy.trapezoid); scipy 1.13 is the first release
+# built for numpy 2.
+numpy>=2.0
+scipy>=1.13
+# Only for src/sdp_check.py, the numerical check of the semidefinite
+# relaxation; no other script imports them.  The check was run with
+# cvxpy 1.7.5 and scs 3.2.11.
+cvxpy>=1.4
+scs>=3.2
+# matplotlib is not needed: no script draws figures (the figures of the paper
+# are drawn by pgfplots directly from the CSV files in data/).

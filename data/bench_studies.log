@@ -1,0 +1,168 @@
+BASELINE CHECK: nominal plant T_eff = T + EA u_bar'^2, EA = 1e+07 N, zoh discretization, dt = 0.02 s
+   nominal    max |difference| from cable_model.build_model (A, B_d, ELL, G): 4.6e-18
+   EA0-Euler  max |difference| from cable_model.build_model (A, B_d, ELL, G): 4.6e-18
+   nominal    D(5 s) node 14 = 0.7494, tau_cl = 5.797 s, tau_ol = 60.158 s (continuous 60.158 s), static u14/f14 = 0.0764 m^2/N, Euler limit 0.0686 s
+   EA0-Euler  D(5 s) node 14 = 0.6325, tau_cl = 12.399 s, tau_ol = 126.403 s (continuous 126.413 s), static u14/f14 = 0.1371 m^2/N, Euler limit 0.1862 s
+[baseline done in 0.1 s]
+D1 axial-stiffness sweep around the nominal EA = 1e+07 N (span-axis closure, T_eff = T + EA u_bar'^2, exact discretization); 5-s quantities for 100 N/m at node 14, nearest channel 4
+   EA 0.0e+00 T_eff [4e+04, 4e+04] N | static u14/f14 0.1371 (x1.8 of nominal, x1 of EA=0) | tau_ol 126.4 s (cont 126.4) | Euler limit 0.1862 s (dt/limit 0.107) | tau_cl 12.4 s | D5 0.6328 (x0.844 of nominal) | slope5 0.02719 strain5 0.001298 quad/lin5 0.398 | static slope 0.04015 strain 0.002177 | u14 5 s 2.122 m, static 13.71 m
+   EA 1.0e+07 (nominal) T_eff [4e+04, 1.35e+05] N | static u14/f14 0.07639 (x1 of nominal, x0.557 of EA=0) | tau_ol 60.16 s (cont 60.16) | Euler limit 0.06862 s (dt/limit 0.291) | tau_cl 5.797 s | D5 0.7494 (x1 of nominal) | slope5 0.02254 strain5 0.001024 quad/lin5 0.33 | static slope 0.03451 strain 0.001774 | u14 5 s 1.891 m, static 7.639 m
+   EA 3.0e+07 T_eff [4e+04, 3.26e+05] N | static u14/f14 0.04461 (x0.584 of nominal, x0.325 of EA=0) | tau_ol 32.8 s (cont 32.8) | Euler limit 0.02951 s (dt/limit 0.678) | tau_cl 3.469 s | D5 0.8134 (x1.09 of nominal) | slope5 0.01702 strain5 0.000726 quad/lin5 0.249 | static slope 0.0258 strain 0.001214 | u14 5 s 1.586 m, static 4.461 m
+   EA 1.0e+08 T_eff [4e+04, 9.92e+05] N | static u14/f14 0.01929 (x0.252 of nominal, x0.141 of EA=0) | tau_ol 14.03 s (cont 14.03) | Euler limit 0.009843 s (dt/limit 2.03) | tau_cl 1.838 s | D5 0.7387 (x0.986 of nominal) | slope5 0.009671 strain5 0.000377 quad/lin5 0.142 | static slope 0.01351 strain 0.0005524 | u14 5 s 1.095 m, static 1.929 m
+   EA 2.7e+08 T_eff [4e+04, 2.61e+06] N | static u14/f14 0.008319 (x0.109 of nominal, x0.0607 of EA=0) | tau_ol 6.25 s (cont 6.25) | Euler limit 0.003758 s (dt/limit 5.32) | tau_cl 0.9836 s | D5 0.6628 (x0.885 of nominal) | slope5 0.005301 strain5 0.0001951 quad/lin5 0.0776 | static slope 0.006294 strain 0.0002347 | u14 5 s 0.6639 m, static 0.8319 m
+[d1 done in 0.2 s]
+D2 tension sweep around the nominal plant (matched model, EA = 1e+07 N, exact discretization; Euler limit as a diagnostic)
+   T 1.00e+04 zoh   tau_ol 109.7 s (cont 109.7) tau_cl 12.22 s | D5 0.8284 (ZOH 0.8284), Spearman vs nominal 0.9848 | static u14 at 100 N/m 14.93 m | 5-s slope 0.05225 strain 0.003149 | bend reaction 2 N/m | Euler limit 0.09184 s
+   T 2.00e+04 zoh   tau_ol 84.17 s (cont 84.17) tau_cl 8.524 s | D5 0.783 (ZOH 0.783), Spearman vs nominal 0.9925 | static u14 at 100 N/m 11.17 m | 5-s slope 0.03627 strain 0.001896 | bend reaction 4 N/m | Euler limit 0.08258 s
+   T 4.00e+04 zoh   tau_ol 60.16 s (cont 60.16) tau_cl 5.797 s | D5 0.7494 (ZOH 0.7494), Spearman vs nominal 1.0000 | static u14 at 100 N/m 7.639 m | 5-s slope 0.02254 strain 0.001024 | bend reaction 8 N/m | Euler limit 0.06862 s
+   T 8.00e+04 zoh   tau_ol 39.55 s (cont 39.55) tau_cl 3.752 s | D5 0.7405 (ZOH 0.7405), Spearman vs nominal 0.9914 | static u14 at 100 N/m 4.793 m | 5-s slope 0.01286 strain 0.0005218 | bend reaction 16 N/m | Euler limit 0.05111 s
+   T 1.60e+05 zoh   tau_ol 23.87 s (cont 23.87) tau_cl 2.259 s | D5 0.7339 (ZOH 0.7339), Spearman vs nominal 0.9659 | static u14 at 100 N/m 2.79 m | 5-s slope 0.006932 strain 0.0002607 | bend reaction 32 N/m | Euler limit 0.03366 s
+[d2 done in 0.2 s]
+D3 tangential closure vs span-axis closure (nearest channel 4)
+   |cos(ell_j^tan, g_j)| per channel: 0.0e+00, 0.0e+00, 0.0e+00, 0.0e+00, 0.0e+00, 0.0e+00, 0.0e+00, 0.0e+00, 0.0e+00, 0.0e+00
+   max_abs_cos_linear_row_vs_gauge          span 1   tangential 0
+   D5_node14                                span 0.74938   tangential 0.83837
+   Dss_node14                               span 0.79159   tangential 0.83834
+   D5_min_over_nodes                        span 0.016345   tangential 0.072399
+   D5_median_over_nodes                     span 0.59437   tangential 0.59229
+   D5_max_over_nodes                        span 0.74938   tangential 1.0756
+   D5_argmin_x                              span 24.39   tangential 975.61
+   Dss_min_over_nodes                       span 0.0088859   tangential 0.072455
+   Dss_median_over_nodes                    span 0.6479   tangential 0.5923
+   Dss_max_over_nodes                       span 0.84798   tangential 1.0756
+   Dss_argmin_x                             span 24.39   tangential 975.61
+   spearman_D5_vs_span_map                  span 1   tangential 0.83302
+   spearman_Dss_vs_span_map                 span 1   tangential 0.76923
+   J_over_Dss_peak_x                        span 487.8   tangential 487.8
+   J_over_Dss_peak_over_median              span 2.6795   tangential 3.7027
+   linear_strain5_nearest_100Nm             span 0.00076982   tangential 0.00032316
+   linear_reading5_nearest_100Nm            span 0.00060046   tangential 0.00025207
+   quadratic_strain5_nearest_100Nm          span 0.00025413   tangential 0.00025413
+   normK                                    span 3766.6   tangential 2772.1
+   state_share                              span 0.47568   tangential 0.0977
+   tau_cl                                   span 5.7967   tangential 0.59741
+   normXi                                   span 280.19   tangential 398.23
+   beta_ratio_med                           span 0.00018414   tangential 0.019854
+   beta_ratio_max                           span 0.0042865   tangential 0.031328
+   Mstar                                    span 50527   tangential 215.02
+   theta_max                                span 0.006062   tangential 0.044304
+   stealth_angle_deg_slope0.05_sign+1       span 1.4788e-06   tangential 72.908
+   stealth_angle_deg_slope0.05_sign-1       span 1.9091e-06   tangential 83.939
+   stealth_angle_deg_slope0.10_sign+1       span 1.7075e-06   tangential 81.294
+   stealth_angle_deg_slope0.10_sign-1       span 1.4788e-06   tangential 82.216
+[d3 done in 0.1 s]
+D4 dynamic mesh convergence (nominal plant, ZOH, dt = 0.02 s; 2439 N at 341.46 m; D per 24.39 N resultant)
+   N  40 per_length Sigma_w    20 | D5 0.7494 Dss 0.7916 | tau_cl 5.797 s tau_ol 60.16 s | slope5 0.022545 (static 0.034505) | u_load 5 s 1.891 m static 7.639 m | Euler limit 0.0686 s
+   N  40 per_node   Sigma_w    20 | D5 0.7494 Dss 0.7916 | tau_cl 5.797 s tau_ol 60.16 s | slope5 0.022545 (static 0.034505) | u_load 5 s 1.891 m static 7.639 m | Euler limit 0.0686 s
+   N  81 per_length Sigma_w    40 | D5 0.8889 Dss 0.8975 | tau_cl 4.939 s tau_ol 60.13 s | slope5 0.022581 (static 0.034502) | u_load 5 s 1.901 m static 7.639 m | Euler limit 0.0156 s
+   N  81 per_node   Sigma_w    20 | D5 1.774 Dss 1.79 | tau_cl 4.942 s tau_ol 60.13 s | slope5 0.022581 (static 0.034502) | u_load 5 s 1.901 m static 7.639 m | Euler limit 0.0156 s
+   N 163 per_length Sigma_w    80 | D5 0.9362 Dss 0.9343 | tau_cl 4.698 s tau_ol 60.12 s | slope5 0.022591 (static 0.034501) | u_load 5 s 1.904 m static 7.639 m | Euler limit 0.00367 s
+   N 163 per_node   Sigma_w    20 | D5 3.715 Dss 3.704 | tau_cl 4.709 s tau_ol 60.12 s | slope5 0.022591 (static 0.034501) | u_load 5 s 1.904 m static 7.639 m | Euler limit 0.00367 s
+   N 327 per_length Sigma_w   160 | D5 0.9493 Dss 0.9445 | tau_cl 4.636 s tau_ol 60.12 s | slope5 0.022593 (static 0.034501) | u_load 5 s 1.905 m static 7.639 m | Euler limit 0.000884 s
+   per_length D5_node14       N=40/81/163/327: 0.74938 / 0.88888 / 0.93623 / 0.94927; last successive-difference ratio 3.63, extrapolated 0.95423 (N=40 is -21.5% of it)
+   per_length Dss_node14      N=40/81/163/327: 0.79159 / 0.89748 / 0.93433 / 0.94455; last successive-difference ratio 3.61, extrapolated 0.94847 (N=40 is -16.5% of it)
+   per_length tau_closed      N=40/81/163/327: 5.7967 / 4.9385 / 4.6983 / 4.6362; last successive-difference ratio 3.87, extrapolated 4.6146 (N=40 is +25.6% of it)
+   per_length slope5_nearest  N=40/81/163/327: 0.022545 / 0.022581 / 0.022591 / 0.022593; last successive-difference ratio 4.21, extrapolated 0.022594 (N=40 is -0.2% of it)
+   per_node   D5_node14       N=40/81/163: 0.74938 / 1.7736 / 3.715; does not converge (ratio 0.53)
+   per_node   Dss_node14      N=40/81/163: 0.79159 / 1.7903 / 3.7036; does not converge (ratio 0.52)
+   per_node   tau_closed      N=40/81/163: 5.7967 / 4.9418 / 4.7088; last successive-difference ratio 3.67, extrapolated 4.6214 (N=40 is +25.4% of it)
+   per_node   slope5_nearest  N=40/81/163: 0.022545 / 0.022581 / 0.022591; last successive-difference ratio 3.95, extrapolated 0.022594 (N=40 is -0.2% of it)
+   static 25-m patch, 100 N/m (cell-overlap load, continuum reference of -(T_eff u')' = q)
+   centre 500 m N  20: centre value 9.2082 m (exact 9.7546) rel err 5.601e-02 | midspan rel err 5.601e-02 | L2 rel err 1.703e-02 | max nodal err 3.955e-04 of max (3.641e-03 m)
+   centre 500 m N  40: centre value 9.5694 m (exact 9.7546) rel err 1.899e-02 | midspan rel err 1.899e-02 | L2 rel err 4.360e-03 | max nodal err 1.003e-04 of max (9.601e-04 m)
+   centre 500 m N  80: centre value 9.7524 m (exact 9.7546) rel err 2.290e-04 | midspan rel err 2.290e-04 | L2 rel err 6.463e-04 | max nodal err 4.676e-03 of max (4.539e-02 m)
+   centre 500 m N 160: centre value 9.754 m (exact 9.7546) rel err 5.798e-05 | midspan rel err 5.798e-05 | L2 rel err 1.639e-04 | max nodal err 1.179e-03 of max (1.149e-02 m)
+   centre 500 m N 320: centre value 9.7544 m (exact 9.7546) rel err 1.459e-05 | midspan rel err 1.459e-05 | L2 rel err 4.129e-05 | max nodal err 2.964e-04 of max (2.890e-03 m)
+   centre 400 m N  20: centre value 8.3696 m (exact 8.852) rel err 5.450e-02 | midspan rel err 1.639e-02 | L2 rel err 2.178e-02 | max nodal err 1.612e-02 of max (1.362e-01 m)
+   centre 400 m N  40: centre value 8.6974 m (exact 8.852) rel err 1.747e-02 | midspan rel err 4.846e-04 | L2 rel err 4.094e-03 | max nodal err 6.285e-04 of max (5.492e-03 m)
+   centre 400 m N  80: centre value 8.838 m (exact 8.852) rel err 1.591e-03 | midspan rel err 2.680e-04 | L2 rel err 5.263e-04 | max nodal err 3.134e-03 of max (2.775e-02 m)
+   centre 400 m N 160: centre value 8.8485 m (exact 8.852) rel err 4.023e-04 | midspan rel err 6.809e-05 | L2 rel err 1.331e-04 | max nodal err 7.944e-04 of max (7.045e-03 m)
+   centre 400 m N 320: centre value 8.8511 m (exact 8.852) rel err 1.012e-04 | midspan rel err 1.716e-05 | L2 rel err 3.347e-05 | max nodal err 2.002e-04 of max (1.775e-03 m)
+[d4 done in 17.5 s]
+D5 damping around the nominal plant (exact ZOH; forward Euler at dt = 0.02 s as a diagnostic); tau estimate c/kappa_1 with kappa_1 the first eigenvalue of K (cL^2/pi^2T at EA = 0); overdamped wavelength 4 pi sqrt(rho T)/c with the midspan tension T
+   c     5 overdamped above 1947 m | tau_ol ZOH 6 s (Euler nan, c/kappa_1 6.046) | tau_cl ZOH 3.368 Euler nan s | D5 ZOH 0.8232 Euler nan | Euler limit 0.006862 s, dt/limit 2.91, Euler plant stable False FloatingPointError
+   c    10 overdamped above 973 m | tau_ol ZOH 10.34 s (Euler nan, c/kappa_1 12.09) | tau_cl ZOH 2.343 Euler nan s | D5 ZOH 0.8081 Euler nan | Euler limit 0.01372 s, dt/limit 1.46, Euler plant stable False FloatingPointError
+   c    25 overdamped above 389 m | tau_ol ZOH 29.62 s (Euler 29.61, c/kappa_1 30.23) | tau_cl ZOH 2.763 Euler 2.764 s | D5 ZOH 0.7775 Euler 0.7775 | Euler limit 0.03431 s, dt/limit 0.583, Euler plant stable True 
+   c    50 overdamped above 195 m | tau_ol ZOH 60.16 s (Euler 60.15, c/kappa_1 60.46) | tau_cl ZOH 5.797 Euler 5.796 s | D5 ZOH 0.7494 Euler 0.7488 | Euler limit 0.06862 s, dt/limit 0.291, Euler plant stable True 
+   c   100 overdamped above 97 m | tau_ol ZOH 120.8 s (Euler 120.8, c/kappa_1 120.9) | tau_cl ZOH 11.67 Euler 11.67 s | D5 ZOH 0.7384 Euler 0.7381 | Euler limit 0.1372 s, dt/limit 0.146, Euler plant stable True 
+   c   200 overdamped above 49 m | tau_ol ZOH 241.8 s (Euler 241.8, c/kappa_1 241.8) | tau_cl ZOH 23.38 Euler 23.38 s | D5 ZOH 0.7852 Euler 0.785 | Euler limit 0.15 s, dt/limit 0.133, Euler plant stable True 
+[d5 done in 0.3 s]
+D6 time step: forward Euler at dt, dt/2, dt/4 against the exact (ZOH) nominal plant (Sigma_w scaled 0.02/dt; one-second window)
+   R per sample fixed  Euler dt      R 1.00e-12 | Euler limit 0.0686 s (dt/limit 0.291) | tau_ol 60.1478 s (cont 60.1578) tau_cl 5.7957 s | static peak 0.07639 | D5 0.74884 
+   R per sample fixed  Euler dt/2    R 1.00e-12 | Euler limit 0.0686 s (dt/limit 0.146) | tau_ol 60.1528 s (cont 60.1578) tau_cl 5.7948 s | static peak 0.07639 | D5 0.74969 
+   R per sample fixed  Euler dt/4    R 1.00e-12 | Euler limit 0.0686 s (dt/limit 0.0729) | tau_ol 60.1553 s (cont 60.1578) tau_cl 5.7944 s | static peak 0.07639 | D5 0.75016 
+   R per sample fixed  ZOH exact dt  R 1.00e-12 | Euler limit 0.0686 s (dt/limit 0.291) | tau_ol 60.1578 s (cont 60.1578) tau_cl 5.7967 s | static peak 0.07639 | D5 0.74938 
+   R scaled 0.02/dt    Euler dt      R 1.00e-12 | Euler limit 0.0686 s (dt/limit 0.291) | tau_ol 60.1478 s (cont 60.1578) tau_cl 5.7957 s | static peak 0.07639 | D5 0.74884 
+   R scaled 0.02/dt    Euler dt/2    R 2.00e-12 | Euler limit 0.0686 s (dt/limit 0.146) | tau_ol 60.1528 s (cont 60.1578) tau_cl 5.7962 s | static peak 0.07639 | D5 0.74906 
+   R scaled 0.02/dt    Euler dt/4    R 4.00e-12 | Euler limit 0.0686 s (dt/limit 0.0729) | tau_ol 60.1553 s (cont 60.1578) tau_cl 5.7964 s | static peak 0.07639 | D5 0.74916 
+   R scaled 0.02/dt    ZOH exact dt  R 1.00e-12 | Euler limit 0.0686 s (dt/limit 0.291) | tau_ol 60.1578 s (cont 60.1578) tau_cl 5.7967 s | static peak 0.07639 | D5 0.74938 
+[d6 done in 0.2 s]
+D7 process-noise scaling (nominal plant, exact discretization, R = 1e-12)
+   Sigma_w     2: D5 7.403, tau_cl 5.822 s, state share of S 0.2769, ||K|| 1190; equivalent intensity 0.04 N^2 s/m^2 per node, 0.976 N^2 s/m per metre; stationary rms u max 0.006227 m, at 500 m 0.006111 m, gauge slope 9.777e-05, linear strain [0.477, 5.19] microstrain
+   Sigma_w    20: D5 0.7494, tau_cl 5.797 s, state share of S 0.4757, ||K|| 3767; equivalent intensity 0.4 N^2 s/m^2 per node, 9.76 N^2 s/m per metre; stationary rms u max 0.01969 m, at 500 m 0.01932 m, gauge slope 0.0003092, linear strain [1.51, 16.4] microstrain
+   Sigma_w   200: D5 0.07506, tau_cl 5.794 s, state share of S 0.7031, ||K|| 1.159e+04; equivalent intensity 4 N^2 s/m^2 per node, 97.6 N^2 s/m per metre; stationary rms u max 0.06227 m, at 500 m 0.06111 m, gauge slope 0.0009777, linear strain [4.77, 51.9] microstrain
+   Sigma_w = 20: stationary rms displacement max 0.01969 m (node 21), at 500 m 0.01932 m; rms gauge slope in [1.7707e-04, 3.0918e-04]; rms linear strain in [1.51, 16.4] microstrain
+   per channel (|alpha_j|, slope rms, linear microstrain rms): 1: 0.0927, 1.771e-04, 16.4; 2: 0.0732, 2.050e-04, 15; 3: 0.0537, 2.384e-04, 12.8; 4: 0.0341, 2.741e-04, 9.36; 5: 0.0146, 3.024e-04, 4.43; 6: 0.0049, 3.092e-04, 1.51; 7: 0.0244, 2.900e-04, 7.07; 8: 0.0439, 2.563e-04, 11.3; 9: 0.0634, 2.211e-04, 14; 10: 0.0829, 1.903e-04, 15.8
+[d7 done in 0.1 s]
+D8 sinusoidal preload (scaled so that the largest channel gauge slope equals s)
+   s 0.010 sign +1: peak force 2.892 N/m, midspan offset 3.841 m, max slope all cells 0.01002 | largest strain channels 0.0007108, all cells 0.0007108 (cell 4) -> dN 7.11 kN (EA 1e7), 71.1 kN (EA 1e8) | gains [1.078, 1.359] | Dss +6.672e-04, D5 +6.662e-04 relative to rest
+   s 0.010 sign -1: peak force 2.892 N/m, midspan offset -3.841 m, max slope all cells 0.01002 | largest strain channels -0.0006474, all cells -0.0006485 (cell 3) -> dN 6.48 kN (EA 1e7), 64.8 kN (EA 1e8) | gains [0.641, 0.922] | Dss -1.968e-03, D5 -1.805e-03 relative to rest
+   s 0.020 sign +1: peak force 5.784 N/m, midspan offset 7.681 m, max slope all cells 0.02003 | largest strain channels 0.001488, all cells 0.001489 (cell 5) -> dN 14.9 kN (EA 1e7), 149 kN (EA 1e8) | gains [1.157, 1.719] | Dss +9.727e-04, D5 +9.988e-04 relative to rest
+   s 0.020 sign -1: peak force 5.784 N/m, midspan offset -7.681 m, max slope all cells 0.02003 | largest strain channels -0.001242, all cells -0.001242 (cell 2) -> dN 12.4 kN (EA 1e7), 124 kN (EA 1e8) | gains [0.281, 0.843] | Dss -1.373e-02, D5 -1.157e-02 relative to rest
+   s 0.025 sign +1: peak force 7.23 N/m, midspan offset 9.602 m, max slope all cells 0.02504 | largest strain channels 0.001902, all cells 0.001908 (cell 5) -> dN 19.1 kN (EA 1e7), 191 kN (EA 1e8) | gains [1.196, 1.898] | Dss +1.067e-03, D5 +1.109e-03 relative to rest
+   s 0.025 sign -1: peak force 7.23 N/m, midspan offset -9.602 m, max slope all cells 0.02504 | largest strain channels -0.001519, all cells -0.001519 (cell 2) -> dN 15.2 kN (EA 1e7), 152 kN (EA 1e8) | gains [0.102, 0.804] | Dss -6.145e-02, D5 -4.668e-02 relative to rest
+   s 0.050 sign +1: peak force 14.46 N/m, midspan offset 19.2 m, max slope all cells 0.05008 | largest strain channels 0.004299, all cells 0.004299 (cell 6) -> dN 43 kN (EA 1e7), 430 kN (EA 1e8) | gains [1.392, 2.797] | Dss +1.303e-03, D5 +1.420e-03 relative to rest
+   s 0.050 sign -1: peak force 14.46 N/m, midspan offset -19.2 m, max slope all cells 0.05008 | largest strain channels -0.002709, all cells -0.002743 (cell 1) -> dN 27.4 kN (EA 1e7), 274 kN (EA 1e8) | gains [-0.797, 0.608] | Dss -5.454e-03, D5 -1.518e-02 relative to rest
+   s 0.100 sign +1: peak force 28.92 N/m, midspan offset 38.41 m, max slope all cells 0.1002 | largest strain channels 0.01076, all cells 0.01076 (cell 34) -> dN 108 kN (EA 1e7), 1.08e+03 kN (EA 1e8) | gains [1.784, 4.594] | Dss +1.436e-03, D5 +1.660e-03 relative to rest
+   s 0.100 sign -1: peak force 28.92 N/m, midspan offset -38.41 m, max slope all cells 0.1002 | largest strain channels -0.004096, all cells -0.004326 (cell 1) -> dN 43.3 kN (EA 1e7), 433 kN (EA 1e8) | gains [-2.594, 0.216] | Dss -2.343e-02, D5 -9.455e-03 relative to rest
+[d8 done in 0.5 s]
+D10 numbers for the text (nominal plant, 100 N/m at node 14, nearest channel 4)
+   span_mean_strain_5s                              7.3053e-05
+   span_mean_strain_5s_linear_part                  4.5846e-05
+   span_mean_strain_5s_quadratic_part               2.7207e-05
+   span_mean_strain_peak_over_event                 7.3053e-05
+   max_adjacent_cell_strain_jump_5s                 0.001422
+   max_jump_between_cells_1based                    14
+   max_adjacent_cell_strain_gradient_5s_per_m       5.8301e-05
+   max_adjacent_cell_strain_jump_peak_over_event    0.001422
+   max_abs_cell_strain_5s                           0.001024
+   armour_steel_area_mm2                            379.38
+   EA_reference_cable_3.4kgm_N                      7.5876e+07
+   EA_assumed_12kgm_cable_N                         2.678e+08
+   u14_5s_over_static                               0.24753
+   u_norm_5s_over_static                            0.12809
+   u14_5s_m                                         1.8907
+   u14_static_m                                     7.6386
+   slope_nearest_5s                                 0.022545
+   slope_nearest_static                             0.034505
+   slope_nearest_5s_over_static                     0.65337
+   strain_nearest_5s                                0.001024
+   strain_nearest_static                            0.0017735
+   strain_nearest_5s_over_static                    0.57735
+   max_abs_slope_5s_all_cells                       0.022545
+[d10 done in 0.0 s]
+D9 false-alarm reference, white N(0, I_10) innovations at 50 Hz, seed 20261115
+   (a, b) 400000 independent 5-s intervals, 250 looks each (4 s)
+   M  50: P_FA over 250 looks at gamma 33.80 = 0.0122 [0.0118, 0.0125]; threshold for 5% = 29.62 [29.58, 29.66] (single-look chi2 quantile 0.95: 18.31)
+   M 150: P_FA over 250 looks at gamma 33.80 = 0.0053 [0.0051, 0.0055]; threshold for 5% = 26.93 [26.89, 26.97] (single-look chi2 quantile 0.95: 18.31)
+   M 750: P_FA over 250 looks at gamma 33.80 = 0.0015 [0.0014, 0.0017]; threshold for 5% = 23.05 [23.00, 23.10] (single-look chi2 quantile 0.95: 18.31)
+   (d) 112000 independent 300-s intervals, 15000 looks each (17 s)
+   M  50: P_FA over 15000 looks at gamma 44.00 = 0.0158 [0.0150, 0.0165] (Bonferroni bound 0.0494)
+   M  50: P_FA over 15000 looks at gamma 33.80 = 0.5097 [0.5067, 0.5126] (Bonferroni bound 1.0000)
+   M  50: 300-s threshold for 5% = 40.94 [40.88, 41.00]
+   M 150: P_FA over 15000 looks at gamma 44.00 = 0.0067 [0.0063, 0.0072] (Bonferroni bound 0.0494)
+   M 150: P_FA over 15000 looks at gamma 33.80 = 0.2520 [0.2494, 0.2545] (Bonferroni bound 1.0000)
+   M 150: 300-s threshold for 5% = 38.63 [38.56, 38.71]
+   M 750: P_FA over 15000 looks at gamma 44.00 = 0.0020 [0.0017, 0.0023] (Bonferroni bound 0.0494)
+   M 750: P_FA over 15000 looks at gamma 33.80 = 0.0667 [0.0653, 0.0682] (Bonferroni bound 1.0000)
+   M 750: 300-s threshold for 5% = 34.66 [34.58, 34.73]
+   (c) 2016 h of stream (362880000 looks), 84 independent segments, level grid step 0.05 (5 s)
+   M  50: up-crossings of 33.80 per hour 12.597 [12.443, 12.753] (25396 events); exceedance fraction 1.991e-04 (chi2 tail 2.000e-04), mean exceedance cluster 2.84 looks
+   M  50: gamma for one up-crossing per 24 h: 48.85 (empirical, 86 events in 2016 h; compatible levels 48.15-49.55), 48.44 (tail fit); up-crossings of 44.0: 0.237 per hour (478 events)
+   M 150: up-crossings of 33.80 per hour 7.304 [7.187, 7.423] (14725 events); exceedance fraction 1.979e-04 (chi2 tail 2.000e-04), mean exceedance cluster 4.88 looks
+   M 150: gamma for one up-crossing per 24 h: 47.45 (empirical, 86 events in 2016 h; compatible levels 46.70-47.75), 47.12 (tail fit); up-crossings of 44.0: 0.152 per hour (307 events)
+   M 750: up-crossings of 33.80 per hour 3.314 [3.235, 3.395] (6682 events); exceedance fraction 2.039e-04 (chi2 tail 2.000e-04), mean exceedance cluster 11.07 looks
+   M 750: gamma for one up-crossing per 24 h: 44.90 (empirical, 85 events in 2016 h; compatible levels 44.50-45.30), 45.18 (tail fit); up-crossings of 44.0: 0.066 per hour (133 events)
+   D9 total 27 s
+[d9 done in 26.7 s]
+total runtime 45.8 s

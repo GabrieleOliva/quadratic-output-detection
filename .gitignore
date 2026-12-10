@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+.python-version
+
+# Editors and operating systems
+.DS_Store
+._*
+.vscode/
+.idea/
+*.swp
+*~
+
+# LaTeX auxiliary files (none should be in this repository).
+# *.log is deliberately NOT ignored: data/*.log and data/mc/*.log are outputs.
+*.aux
+*.bbl
+*.blg
+*.out
+*.toc
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+
+# Local scratch files of the working package
+data/superseded/
+data/mc/campaign_time.txt
+mc_prefix_backup/
+figures/

@@ -1,0 +1,42 @@
+{
+  "title": "quadratic-output-detection: simulation code and data for innovation-based detection and localization under quadratic outputs",
+  "upload_type": "software",
+  "version": "1.0.0",
+  "description": "Simulation code and data for the paper 'Innovation-based detection and localization of persistent disturbances in linear systems with quadratic outputs, motivated by submarine-cable monitoring' (G. Oliva, C. Fioravanti, M. Menci, B. Mazzá, M. Vasta, R. Setola; European Journal of Control, under review). The scripts implement an extended Kalman filter with second-order measurement prediction, a windowed chi-square test and a localizer based on fault signatures propagated through the running filter. They are applied to an idealized pre-curved tensioned-cable benchmark, which is not a predictive model of a field cable. The repository contains the Monte Carlo campaign that compares four monitors, deterministic studies, numerical checks of the theoretical results, and the CSV files from which the figures and tables of the paper are drawn.",
+  "creators": [
+    {
+      "name": "Oliva, Gabriele",
+      "affiliation": "Università Campus Bio-Medico di Roma"
+    },
+    {
+      "name": "Fioravanti, Camilla",
+      "affiliation": "Università Campus Bio-Medico di Roma"
+    },
+    {
+      "name": "Menci, Marta",
+      "affiliation": "Università Campus Bio-Medico di Roma"
+    },
+    {
+      "name": "Mazzá, Bianca",
+      "affiliation": "Università Campus Bio-Medico di Roma"
+    },
+    {
+      "name": "Vasta, Marcello",
+      "affiliation": "Università degli Studi \"G. d'Annunzio\" Chieti-Pescara; Università Campus Bio-Medico di Roma"
+    },
+    {
+      "name": "Setola, Roberto",
+      "affiliation": "Università Campus Bio-Medico di Roma"
+    }
+  ],
+  "license": "MIT",
+  "access_right": "open",
+  "keywords": [
+    "fault detection",
+    "innovation testing",
+    "extended Kalman filter",
+    "quadratic measurement",
+    "submarine cable monitoring",
+    "Monte Carlo"
+  ]
+}

@@ -1,0 +1,111 @@
+HORIZON SWEEP (rank correlation against the asymptotic geometry)
+    horizon           rays          layouts   |D|/|D_ss|
+        1 s          0.723           -1.000        0.865
+        2 s          0.823            0.200        0.847
+        5 s          0.890            0.200        0.860
+       10 s          0.916            0.800        0.915
+       15 s          0.938            0.800        0.946
+       30 s          0.947            1.000        0.984
+       60 s          0.966            1.000        0.999
+      120 s          0.998            1.000        1.000
+
+SUSTAINED EVENT: 3 N/m for 300 s at node 13
+                                        M=50 (1.0 s)   M=750 (15 s)
+   threshold                                   43.97         43.97
+   max_statistic_before_event                  26.85         16.23
+   median_statistic_during_event               15.12         96.47
+   max_statistic_during_event                   48.6         159.3
+   detection_delay_s                           28.96          7.98
+   peak_displacement_m                          0.40          0.40
+   peak_gauge_slope                           0.0021        0.0021
+CSV written: <tmp>/horizon_sweep.csv, <tmp>/long_event.csv, <tmp>/long_event_trace.csv
+
+SUSTAINED EVENT, MONTE CARLO: 1000 event and 1000 event-free runs
+   [   126s] event runs  250+ done in 126 s
+   [   127s] event runs    0+ done in 127 s
+   [   131s] event runs  300+ done in 130 s
+   [   134s] event runs  450+ done in 133 s
+   [   134s] event runs  600+ done in 133 s
+   [   135s] event runs   50+ done in 134 s
+   [   137s] event runs  400+ done in 136 s
+   [   140s] event runs  550+ done in 140 s
+   [   141s] event runs  200+ done in 140 s
+   [   143s] event runs  100+ done in 143 s
+   [   143s] event runs  350+ done in 143 s
+   [   147s] event runs  500+ done in 146 s
+   [   147s] event runs  150+ done in 146 s
+   [   256s] event runs  850+ done in 122 s
+   [   265s] event runs  900+ done in 130 s
+   [   268s] event runs  650+ done in 141 s
+   [   272s] null  runs    0+ done in 132 s
+   [   273s] null  runs   50+ done in 132 s
+   [   274s] null  runs  150+ done in 131 s
+   [   274s] event runs  700+ done in 147 s
+   [   275s] event runs  800+ done in 141 s
+   [   282s] null  runs  200+ done in 136 s
+   [   284s] event runs  750+ done in 154 s
+   [   284s] null  runs  250+ done in 137 s
+   [   285s] event runs  950+ done in 148 s
+   [   286s] null  runs  100+ done in 143 s
+   [   396s] null  runs  300+ done in 141 s
+   [   401s] null  runs  650+ done in 126 s
+   [   406s] null  runs  350+ done in 141 s
+   [   408s] null  runs  400+ done in 140 s
+   [   413s] null  runs  800+ done in 128 s
+   [   413s] null  runs  500+ done in 140 s
+   [   420s] null  runs  700+ done in 137 s
+   [   421s] null  runs  600+ done in 146 s
+   [   421s] null  runs  550+ done in 147 s
+   [   421s] null  runs  900+ done in 135 s
+   [   421s] null  runs  850+ done in 137 s
+   [   422s] null  runs  450+ done in 150 s
+   [   423s] null  runs  750+ done in 139 s
+   [   466s] null  runs  950+ done in 69 s
+   wall 466 s, CPU 5446 s
+                                            M=50 (1 s)   M=750 (15 s)
+   runs_event                                     1000           1000
+   runs_event_free                                1000           1000
+   threshold_bonferroni                        43.9696        43.9696
+   threshold_exact_300s                        40.7676        34.5782
+   threshold_exact_60s                         36.7386        29.8547
+   pd_bonf                                       0.943              1
+   pd_lo_bonf                                 0.926777       0.996318
+   pd_hi_bonf                                 0.956546              1
+   delay_med_bonf                                70.88           9.52
+   delay_q10_bonf                               11.116          7.118
+   delay_q90_bonf                              193.324          11.58
+   delay_uncond_med_bonf                         77.36           9.52
+   delay_uncond_q90_bonf                        236.72          11.58
+   pd_exact                                      0.999              1
+   pd_lo_exact                                0.994441       0.996318
+   pd_hi_exact                                0.999975              1
+   delay_med_exact                               34.98           8.02
+   delay_q10_exact                               6.428          5.678
+   delay_q90_exact                             114.896          10.22
+   delay_uncond_med_exact                        34.98           8.02
+   delay_uncond_q90_exact                       114.96          10.22
+   pre_event_max_q05                           24.6088        15.1944
+   pre_event_max_q10                            25.463         16.435
+   pre_event_max_q25                           27.0864        18.3371
+   pre_event_max_q50                           28.9654        21.0269
+   pre_event_max_q75                           31.5862        24.0181
+   pre_event_max_q90                           34.2613        27.5415
+   pre_event_max_q95                           35.9817         30.094
+   pre_event_max_q99                           39.8139        34.0166
+   pre_event_max_mean                          29.5566        21.5407
+   fa_pre60_bonferroni                           0.001          0.001
+   fa_pre60_bonferroni_lo                  2.53175e-05    2.53175e-05
+   fa_pre60_bonferroni_hi                   0.00555892     0.00555892
+   fa_pre60_exact60                              0.041          0.055
+   fa_pre60_exact60_lo                       0.0295802      0.0416988
+   fa_pre60_exact60_hi                       0.0552125      0.0709915
+   fa_free300_bonferroni                         0.017          0.002
+   fa_free300_bonferroni_lo                 0.00993351    0.000242301
+   fa_free300_bonferroni_hi                  0.0270795     0.00720584
+   fa_free300_exact300                           0.056          0.047
+   fa_free300_exact300_lo                    0.0425755      0.0347351
+   fa_free300_exact300_hi                    0.0721077      0.0620126
+   max_statistic_during_event_median           49.8547        164.724
+   window_samples                                   50            750
+   window_seconds                                 1.00          15.00
+CSV written: <tmp>/long_event_mc.csv
